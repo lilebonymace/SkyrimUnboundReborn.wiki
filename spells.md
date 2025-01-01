@@ -1,6 +1,6 @@
 # spells : object (optional)
 
-Allows to add new spells to SUR or remove existing spells.
+Allows to add new spells to SUR or remove existing spells. New staffs are included into the randomization.
 
 ## Properties
 
