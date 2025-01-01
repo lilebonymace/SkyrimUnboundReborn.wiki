@@ -2,8 +2,6 @@
 
 New armor sets. One element of this array is one armor set option. 
 
-If you want to add variants to the default armor sets or change them in any other way, you can't do that using the extension framework. For that you need to edit edit SUR leveled lists.
-
 ## Properties
 
 ### fArmorSet : form (required)
