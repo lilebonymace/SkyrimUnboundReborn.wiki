@@ -2,7 +2,7 @@
 
 New holds. One element of this array is one hold. 
 
-## Properties:
+## Properties
 
 ### fHoldList : form (required)
 You need to create a **FormList** record for your hold and specify it here. You can either pre-fill this formlist with all locations that belong to this hold or keep the formlist empty and make SUR fill it by setting this formlist in **fHoldList** on each location that belongs to this hold (not needed if you fill the formlist yourself).
