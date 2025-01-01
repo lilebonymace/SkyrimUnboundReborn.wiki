@@ -2,7 +2,7 @@
 
 New location types. One element of this array is one location type (like **City** or **Inn**). 
 
-## Properties:
+## Properties
 
 ### fLocationTypeList : form (required)
 You need to create a FormList record for your location type and specify it here. You can either pre-fill this formlist with all locations that belong to this type or keep the formlist empty and make SUR fill it by setting this formlist in **fLocationTypeList** on each location that belongs to this type (not needed if you fill the formlist yourself).
