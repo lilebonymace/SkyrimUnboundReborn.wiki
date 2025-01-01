@@ -1,4 +1,4 @@
-# locationTypes : array of objects (optional)
+# locationTypes : object[] (optional)
 
 New location types. One element of this array is one location type (like **City** or **Inn**). 
 
