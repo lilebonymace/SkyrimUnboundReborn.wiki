@@ -11,7 +11,7 @@ This can be either an **Object Reference** that the player will be teleported to
 The name of this location. If the name is not set, SUR will try to automatically retrieve it in the following priority: parent cell name > parent location name > parent worldspace name.
 
 ### sType : string (optional)
-If your location belongs to one of the default types, this must be the name of that type. **Jail** locations can't be added this way, they are created automatically for addon-added holds. Valid values: **"City"**, **"Town"**, **"Inn"**, **"Wilderness"**, **"Border"**, **"Docks"**, **"Temple"**, **"Player Home"**, **"Homeless Shelter"**, **"Faction Headquarters"**, **"Bandit Camp"**, **"Warlock Lair"**, **"Vampire Lair"**, **"Other"**. **Other** can be used if your location doesn't belong to any of the default types and you don't want to create a new one. See notes about default location types below.
+If your location belongs to one of the default types, this must be the name of that type. **Jail** locations can't be added this way, they are created automatically for addon-added holds. Valid values: **"City"**, **"Town"**, **"Inn"**, **"Wilderness"**, **"Border"**, **"Docks"**, **"Temple"**, **"Player Home"**, **"Homeless Shelter"**, **"Faction Headquarters"**, **"Bandit Camp"**, **"Warlock Lair"**, **"Vampire Lair"**, **"Other"**. **Other** can be used if your location doesn't belong to any of the default types and you don't want to create a new one. See notes about default location types.
 
 ### fLocationTypeLists : form (optional)
 If your location belongs to an addon-added location type, this is its **FormList** record (the one specified in **fLocationTypeList** of that location type). This property can be used to add locations to location types added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
@@ -23,10 +23,10 @@ If your location belongs to one of the default holds, this must be the name of t
 If your location belong to an addon-added hold, this is its **FormList** record (the one specified in **fHoldList** of that hold). This property can be used to add locations to holds added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property). Each location must have a hold assigned, whether it's via **sHold**, **fHoldList** or by prefilling your hold formlist.
 
 ### fQuest : form (optional)
-(see Running Scripts section) The quest hosting the custom script.
+(see Running Scripts) If you need to run a custom script when teleporting the player to this location, you can specify here a custom quest with a custom script that extends SkyrimUnboundLocationAddonScript.
 
 ### sParam : string (optional)
-(see Running Scripts section) A custom string parameter passed as locationParam to custom scripts.
+(see Running Scripts) A custom string parameter passed as **locationParam** to your location script.
 
 ### sAutoLocalInhabitant : string (optional)
 Sets how **Local Inhabitant = Auto** works for this location. Valid values: **"Disabled"**, **"Region"**, **"Settlement"**. If not set, the location type value will be used (for vanilla location types: **Player Home**, **Homeless Shelter**, **Faction Headquarters** = **"Settlement"**; **Bandit Camp**, **Warlock Lair**, **Vampire Lair** = **"Region"**). This property can also be set for a location type, the location value overrides the location type value.
