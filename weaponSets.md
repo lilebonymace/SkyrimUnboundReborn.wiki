@@ -25,3 +25,7 @@ Armor sets (**fArmorSet**) that this weapon set will be set as auto weapon set o
     }
 ]
 ```
+
+## Examples
+
+See the **Beyond Skyrim Morrowind - Bonemold Weapon Pack** addon.
