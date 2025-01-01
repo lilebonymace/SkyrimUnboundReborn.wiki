@@ -115,6 +115,6 @@ JSONs can contain the following top-level blocks (objects and arrays):
 - [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons)
 - [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells)
 - [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs)
-- items
+- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
