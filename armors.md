@@ -2,7 +2,7 @@
 
 New armor sets. One element of this array is one armor set option.
 
-If you want to add variants to the default options or change them in any other way, you need not to create an addon but to edit SUR leveled lists. 
+If you want to add variants to the default armor sets or change them in any other way, you need not to create an addon but to edit SUR leveled lists. 
 
 ## Properties
 
