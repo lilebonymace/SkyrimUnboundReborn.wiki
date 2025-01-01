@@ -60,3 +60,35 @@ An example for a location that is by some reason only fits noble breton or high 
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"DisableNearbyPredators"** - Enables the default auto predators disabler script for this location type. It automatically disables nearby predators in a certain radius from the player when the player is teleported. It only disables actors that have **ActorTypeAnimal** keyword and are in one of the following factions: **PredatorFaction**, **SkeeverFaction**, **TrollFaction**. It's always automatically enabled for **Wilderness** locations, you don't need to add this flag to them.
 - **"AlwaysGiveLightIfRandom"** - By default when the light (torch/lantern) is set to **Random**, SUR gives the player a light with 100% chance if the player spawns inside an interior, the parent location of which has **LocTypeDungeon** keyword, if the player is not a vampire, doesn't have **Candlelight** or **Magelight** spell. This flag allows to enable this feature for other locations.
+
+## Template
+
+```json
+"locationTypes" :
+[
+    {
+        "fLocationTypeList" : "0x0|Plugin Name.esp",
+        "sName" : "Location Type Name",
+        "sDescription" : "Location type description.",
+        "fQuest" : "0x0|Plugin Name.esp",
+        "sParam" : "CustomParameter",
+        "sAutoLocalInhabitant" : "Region/Settlement",
+        "iAutoBounty" : [ 250, 2500, 1-100 ],
+        "conditions" : {
+            "never" : 0/1,
+            "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
+            "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
+            "hasSpells": 0/1,
+            "hasWeapon" : 0/1,
+            "hasWeaponOrSpells" : 0/1,
+            "isInArmor" : 0/1,
+            "isInRags" : 0/1,
+            "isVampire" : 0/1,
+            "isWerewolf" : 0/1,
+            "wealthIsOrHigherThan" : 1-4,
+            "wealthIsOrHigherThan" : 1-4
+        },
+        "sFlags" : [ "DisableNearbyPredators", "AlwaysGiveLightIfRandom" ]
+    }
+]
+```
