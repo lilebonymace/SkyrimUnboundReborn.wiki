@@ -1,4 +1,4 @@
-# Locations - Running scripts
+# Adding Scripts to Locations
 
 It's possible to run a custom Papyrus script when your starting in your location, which allows you to perform any actions in addition to teleporting the player to the starting locations: adding items, enabling/disabling objects, completing/advancing/starting quests, adding the player to a faction, etc. If you don't need it, you don't need to do anything described on this page.
 
