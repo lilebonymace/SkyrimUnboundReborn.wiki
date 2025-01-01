@@ -63,6 +63,13 @@ JSON files can be created or edited in any text editor, even the Windows Notepad
 ```
 Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
 
+## Examples
+
+At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list that includes most of the addons available:
+- SUR comes with some addons that are always installed. You can find them in **Data\SKSE\Plugins\SkyrimUnbound\Addons**.
+- SUR has some addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they are in the **addons** folder.
+- There are also some third-party addons.
+
 # Addon JSONs
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
