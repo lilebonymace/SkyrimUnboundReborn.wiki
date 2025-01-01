@@ -94,7 +94,7 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 JSONs can contain the following top-level blocks (objects and arrays):
 
-- **requirements**
+- [**requirements**](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements)
 - **locationTypes**
 - **holds**
 - **locations**
