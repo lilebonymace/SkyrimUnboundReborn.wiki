@@ -21,7 +21,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 - Other than that, you don't need to do anything to enable the addon in SUR.
 
 ## What addons consist of
-An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon that SUR reads and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
+An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
 
 Addons can also have (depending on what the addon does):
 - **.esp** plugin
@@ -37,7 +37,7 @@ In most cases creating an addon requires using [xEdit](https://www.nexusmods.com
 
 ### JSONs
 
-JSON files can be edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** would be better. If you don't know what JSON is, it's basically a special format of a text file, for example:
+JSON files can be created or edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** would be better. If you don't know what JSON is, it's basically a special format of a text file, for example:
 
 ```json
 {
@@ -61,15 +61,52 @@ JSON files can be edited in any text editor, even the Windows Notepad, though a 
     ]
 }
 ```
-Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has syntax errors.
+Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
 
-# JSON Structure
+# General Rules
 
-This section describes the structure of SUR addon JSONs.
+Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
+
+## Structure
+
+JSONs can contain the following top-level blocks (objects and arrays):
+
+- **requirements**
+- **locationTypes**
+- **holds**
+- **locations**
+- **armors**
+- **weaponSets**
+- **weaponTypes**
+- **weapons**
+- **staffs**
+- **spells**
+- **items**
+
+All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
 ## General notes about JSONs
 - JSON names don't matter and only affect the order in which they are loaded.
-- If a JSON has JSON syntax errors or many other errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
+- If a JSON has JSON invalid syntax or errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
 - Due to Papyrus and PapyrusUtil limitations, all names of JSON properties are case-sensitive, but at the same time SUR can't automatically find incorrect case errors for values that are optional, so be careful with this and use the capitalization exactly like in the documentation.
 - Property **__comment** is reserved for comments in JSONs, if you want to add any.
 - String values such as option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
+
+## Referencing forms (records) in JSON
+
+Game forms (records) are referenced in JSONs using a string in a special format. For example:
+```
+"0x801|Dawnguard.esm"
+```
+- **Dawnguard.esm** - the name of the plugin (with the extension) that the record is defined in.
+- **801** - the FormID of the record without the load order prefix (the load order prefix is the first 2 digits of the FormID, or the first 5 digits (FExxx) if the plugin is .esl or ESL-flagged). The leading zeros can be removed. In this example: the full FormID - 04000801, after removing the load order prefix - 000801, after removing leading zeros - 801.
+- **0x** - a mandatory prefix (technically it says that the number 801 is hexadecimal and not decimal).
+
+Alternatively you can specify the FormID in a decimal form, without the **0x** prefix. To convert FormIDs to decimal form you can use an online converter (hexadecimal number to decimal), which there are plenty of. For example the example above in decimal form will look like:
+```
+"2049|Dawnguard.esm"
+```
+<ins>**This is the only format supported on LE**</ins>, since the LE version of PapyrusUtil is outdated and doesn't support the hexadecimal format.
+
+
+
