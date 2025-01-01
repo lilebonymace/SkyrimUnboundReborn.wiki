@@ -1,6 +1,6 @@
 # locations : object[] (optional)
 
-New locations. One element of this array is one starting location option (like **City** > **Solitude** or **Inn** > **The Winking Skeever**). 
+New locations. One element of this array is one starting location option (like **City** > **Solitude** or **Inn** > **The Winking Skeever**). New locations are included into the randomization, and you can also add randomization conditions.
 
 ## Properties
 
