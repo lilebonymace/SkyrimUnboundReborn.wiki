@@ -1,6 +1,6 @@
 # holds : object[] (optional)
 
-New holds. One element of this array is one hold. 
+New holds. One element of this array is one hold. Any mod-added worldspaces can be added as holds. New holds are included into the randomization if they are selected in the MCM.
 
 ## Properties
 
