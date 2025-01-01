@@ -1,4 +1,14 @@
+# requirements 
+
+The **requirements** block specifies requirements of your JSON: plugins required for the JSON to be loaded, as well as incompatible plugins, in the presence of which the JSON must not be loaded.
+Even though it's not required, it's recommended to specify requirements of your JSON, since they prevent a bug that old versions of PapyrusUtil (LE versions or the SE version for v1.5.97 i.e. pre-AE) have - if the plugin that a record is from is missing or disabled, it will try to pick the record with the same FormID from Skyrim.esm. So specifying requirements prevents this bug if the user disabled your addon .esp or the .esp of the mod that the addon is for, or doesn't even have that mod installed.
+It's also useful if you want to distribute multiple addons that don't have their own plugins in a single archive, so that the user installs one package and only the addons for the mods that the user has installed will be loaded.
+
+You don't need to specify vanilla plugins or Skyrim Unbound.esp there. You don't need to specify all of the required plugins, just the ones that are enough to check if they're loaded in the game or not. For example if your addon comes with a .esp Skyrim Unbound Addon - Cool Sexy Armor.esp that has Cool Sexy Armor.esp and Skyrim.esm as masters, it's enough to only specify Skyrim Unbound Addon - Cool Sexy Armor.esp in requirements, since it won't be loaded if any of its masters aren't loaded.
+
 # requirements : object (optional)
+
+## Properties:
 
 ### required : string array (optional)
 An array of plugin names (with extensions). If any of the listed plugins is not found, the JSON won't be loaded.
