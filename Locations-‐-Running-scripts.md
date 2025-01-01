@@ -43,16 +43,16 @@ SkyrimUnboundLocationAddonScript provides the following functions that you can u
 function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
 endFunction
 ```
-You can implement this function in your script. SUR calls this function before teleporting the player to the selected strarting location.
+A callback function called by SUR before teleporting the player to the selected strarting location. The player gets teleported when one of two things happen:
+1. your **PrepareStart** function returns (finishes running)
+2. your script calls **TeleportPlayer** while **PrepareStart** is running
 
 **Parameters:**
 - **ObjectReference teleportMarker**. This is the reference (the marker) that the player is being teleported to (the one you specified in **fLocation** on your location).
 - **string locationTypeParam.** A custom string parameter for location types. If **sParam** is specified on the location type in its JSON, SUR will pass that value in this parameter. If it's not specified, this parameter will be an empty string. If you use a location type from another addon, its location type **sParam** will be passed to your function.
 - **string locationParam.** A custom string parameter for specific locations. If **sParam** is specified on the specific location in its JSON, SUR will pass that value in this parameter. If it's not specified, this parameter will be an empty string.
 
-If this script is used for multiple locations or/and location types, you can use the parameters of this function to identify which location was selected this time.
-
-Method 1 - check teleportMarker (compare with specific markers or check if a location type formlist contains this marker):
+If this script is used for multiple locations or/and location types, you can use the parameters of this function to identify which location was selected this time. You can either check teleportMarker (compare with specific markers or check if a location type formlist contains this marker) or use the custom parameters.
 ```papyrus
 ObjectReference Property MyMarker1 Auto 
 ObjectReference Property MyMarker2 Auto 
@@ -67,10 +67,9 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
     if MyLocTypeList1.HasForm(teleportMarker)
         ; do stuff needed for all locations in MyLocTypeList1
     endif
-    ; do stuff needed for all locations that this quest is used for
+    ; do stuff needed for all locations that this script is used for
 endFunction
 ```
-Method 2 - use the custom parameters:
 ```papyrus
 function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
     if locationParam == "1" ; as set on the location 1 in the .json
@@ -81,13 +80,9 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
     if locationTypeParam == "MyType1" ; as set on the location type 1 in the .json
         ; do stuff needed for all locations of type 1
     endif
-    ; do stuff needed for all locations that this quest is used for
+    ; do stuff needed for all locations that this script is used for
 endFunction
 ```
-
-The player doesn't get teleported unless one of two things happen:
-1) Your PrepareStart function returned (ended)
-2) Your script called **TeleportPlayer** function
 
 ### function TeleportPlayer
 ```papyrus
@@ -108,20 +103,20 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
 endFunction
 ```
 
-
-
-
-
-
-
-### When your code runs and how to control that
-
-If you have some code that runs after teleportation, SUR doesn't wait for the PrepareStart() function to return - both scripts run in in parallel and SUR enables controls and advances the SkryimUnbound quest stage regardless of whether your function already returned or not. This is the desired behavior in most cases, but not if you want to show some messagebox or other menu to the player in your location addon script, because then if the player has other mods that add menus that pop up after the game start (like class selection), these menus will interfere with yours. For such cases there's AfterTeleportationSync() function.
-AfterTeleportationSync() is another function that you can use in addition to PrepareStart(). It's called after the player is teleported to the starting location and (which is the difference from code after you call TeleportPlayer() in PrepareStart()) SUR waits for this function to return before enabling player controls and advancing the SkyrimUnbound quest stage. It means that mod-added menus that pop-up after the game start and check these things to determine when to pop up will be delayed until this function returns.
+### function AfterTeleportationSync
 ```papyrus
 function AfterTeleportationSync(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
 endFunction
 ```
+
+A callback function called by SUR after teleporting the player to the selected strarting location, but before doing anything that it does after the teleportation: enabling controls, advancing the stage of SkyrimUnbound quest, etc. SUR will wait for this function to return before doing anything, i.e. it's run synchronously with the SUR script. 
+
+If you need to run some code after teleporting the player, in most cases it's better to write it inside **PrepareStart** and call **TeleportPlayer** before that code. When you call **TeleportPlayer**, SUR doesn't wait for **PrepareStart** to return before doing anything after the teleportation, i.e. that code in your script is run asynchronously with the SUR script. This is the desired behavior in most cases. 
+
+One case in which you may want to use **AfterTeleportationSync** instead of that is if you want to show some messagebox or menu to the player after the start. If the player has other mods that add menus that pop up after the game start (like class selection), these menus will interfere with yours. For such cases there's AfterTeleportationSync() function. However it only works for mods that wait until the SkyrimUnbound quest is at a certain stage or until the controls are enabled.
+
+**Parameters**: Same as in **PrepareStart**.
+
 Notes
 
 Starting and stopping your quest
