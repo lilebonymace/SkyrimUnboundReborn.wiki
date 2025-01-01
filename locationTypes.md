@@ -14,10 +14,10 @@ The name of this location type.
 The description of this location type that is displayed at the bottom of the MCM when you highlight the MCM option.
 
 ### fQuest : form (optional)
-(see Running Scripts section) The quest hosting the custom script.
+(see Running Scripts) If you need to run a custom script when teleporting the player to locations of this type, you can specify here a custom quest with a custom script that extends SkyrimUnboundLocationAddonScript.
 
 ### sParam : string (optional)
-(see Running Scripts section) A custom string parameter passed as **locationTypeParam** to custom scripts.
+(see Running Scripts) A custom string parameter passed as **locationTypeParam** to your location script.
 
 ### sAutoLocalInhabitant : string (optional)
 Sets how **Local Inhabitant = Auto** works for locations of this type. Valid values: **"Region"**, **"Settlement"**. If not set, it's **"Disabled"**. This property can also be set for a specific location, the location value overrides the location type value.
