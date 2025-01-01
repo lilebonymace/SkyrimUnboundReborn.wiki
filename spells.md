@@ -14,6 +14,39 @@ Spells to remove from SUR. It can only remove vanilla spells and spells added by
 ### restoration : form[] (optional)
 Spells of the corresponding schools to add to SUR. Spell names are extracted automatically.
 
+## Template
+
+```json
+"spells" : 
+{
+    "remove" :
+    [
+        "0x0|Plugin Name.esp",
+        "0x0|Plugin Name.esp"
+    ],
+    "alteration" : 
+    [
+        "0x0|Plugin Name.esp",
+        "0x0|Plugin Name.esp"
+    ],
+    "conjuration" : 
+    [
+        "0x0|Plugin Name.esp",
+        "0x0|Plugin Name.esp"
+    ],
+    "illusion" : 
+    [
+        "0x0|Plugin Name.esp",
+        "0x0|Plugin Name.esp"
+    ],
+    "restoration" : 
+    [
+        "0x0|Plugin Name.esp",
+        "0x0|Plugin Name.esp"
+    ]
+}
+```
+
 ## Examples
 
 From the **Mysticism** addon:
