@@ -1,0 +1,75 @@
+# armors : object[] (optional)
+
+New armor sets. One element of this array is one armor set option. 
+
+## Properties:
+
+### fArmorSet : form (required)
+**LeveledItem** (leveled list) or **Outfit** record that contains this armor set. If a leveled list or outfit containing all the armor parts you need already exists, you can just use it. If it doesn't, you can create a new one in xEdit or CK. Yes, you can't just list armor parts in JSON.
+There are no limitations on the structure and contents of the armor set list. The only rules:
+- If you want to define a default headgear, include it into the armor set. Depending on the **Headgear** selected by the player, it will be either untouched, removed or replaced with a hood.
+- If you want to specify a shield that should be given with your armor set, include it into the armor set. If the shield is not included, the defaullt one will be given (hide shield for clothes and light armor, iron shield for heavy armor). The shield will be automatically removed when it's not needed.
+
+In fact you can add any additional items that need to be given with this armor set into it.
+
+### sName : string (required)
+The name of your armor set.
+
+### sType : string (required)
+The armor type of this armor. Valid values: **"Clothes"**, **"Light"**, **"Heavy"**.
+
+### fAutoWeaponSet : form (optional)
+Allows to specify a weapon set that will be always given with your armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set.
+
+### sFlags : string[] (optional)
+Flags here are strings in the array. To add a flag, add it to the array. Flags:
+- **"AddToRandom"** - Includes your armor set into the randomization (new armors are not included into the randomization without this flag).
+- **"EntryLevelArmor"** - Includes your armor set into the randomization if **Only Entry-Level Armors** is enabled in the MCM. Does nothing for clothes, since SUR considers any clothes entry-level armor. Requires **AddToRandom** flag.
+- **"NoRandomHood"** - Prevents getting a college hood with your armor set when **Headgear** is set to **Random**.
+- **"NoRandomShield"** - Prevents getting a shield with your armor set when all weapons or **One-Handed Combination** are **Random**. This is not needed for clothes, since shields are not randomly given with clothes.
+- **"MageOutfit"** - Tells SUR that your armor set is mage robes or mage armor. It affects randomization.
+- **"VampireOutfit"** - Only useful with **AddToRandom**. This flag excludes this armor from the randomization if the player is not a vampire.
+
+## Template
+
+```json
+"armors" :
+[
+    {
+        "fArmorSet" : "0x0|Plugin Name.esp",
+        "sName" : "Armor Set Name",
+        "sType" : "Clothes/Light/Heavy",
+        "fAutoWeaponSet" : "0x0|Plugin Name.esp",
+        "sFlags" : [ "AddToRandom", "EntryLevelArmor", "NoRandomHood", "NoRandomShield", "MageOutfit", "VampireOutfit" ]
+    }
+]
+```
+
+## Examples
+
+A complete JSON:
+1. Whiterun Guard Armor. Not added to randomization.
+2. Forsworn Armor. Not added to randomization. Has flags to prevent getting hoods and shields randomly, because forsworn don't use them.
+3. Chef Clothes. Added to randomization.
+```json
+"armors" :
+[
+    {
+        "fArmorSet" : "0xD33C6|Skyrim.esm",
+        "sName" : "Whiterun Guard Armor",
+        "sType" : "Light"
+    },
+    {
+        "fArmorSet" : "0x43BD9|Skyrim.esm",
+        "sName" : "Forsworn Armor",
+        "sType" : "Light",
+        "sFlags" : [ "NoRandomHood", "NoRandomShield" ]
+    },
+    {
+        "fArmorSet" : "0x1BC5E|Skyrim.esm",
+        "sName" : "Chef Clothes",
+        "sType" : "Clothes",
+        "sFlags" : [ "AddToRandom" ]
+    }
+]
+```
