@@ -19,3 +19,48 @@ Names of **.esp**/**.esm**/**.esl** plugins (with extensions), at least one of w
 
 ### incompatible : string array (optional) 
 Names of **.esp**/**.esm**/**.esl** plugins (with extensions) that this addon is incompatible with. If at least one of these plugins is found, the JSON won't be loaded.
+
+## Template
+
+```json
+{
+    "requirements" : 
+    {
+        "required" : [ "Plugin Name 1.esp", "Plugin Name 2.esp" ],
+        "requiredAny" : [ "Plugin Name 3.esp", "Plugin Name 4.esp" ],
+        "incompatible" : [ "Plugin Name 5.esp", "Plugin Name 6.esp" ]
+    }
+}
+```
+
+## Examples
+
+The default addon for **Mysticism** (this addon doesn't have its own .esp, it adds spells from MysticismMagic.esp):
+```json
+"requirements" : 
+{
+    "required" : [ "MysticismMagic.esp" ]
+}
+```
+
+The Orc Strongholds addon (this addon comes with an .esp so it's enough to only specify it):
+```json
+"requirements" : 
+{
+    "required" : [ "Skyrim Unbound Addon - Orc Strongholds.esp" ]
+}
+```
+
+The default addon for **Balance Adjustments for Apocalypse** and **Balance Adjustments for Apocalypse - Vokrii - Vokriinator**﻿ (this addon adds and removes some spells from **Apocalypse - Magic of Skyrim.esp**, which all of these .esp-s have as a master, but the addon only loads if any of the versions of **Balance Adjustments for Apocalypse** is installed):
+```json
+"requirements" : 
+{
+    "requiredAny" : [ 
+        "Apocalypse Adjustments - Vanilla.esp", 
+        "Apocalypse Adjustments - Ordinator.esp", 
+        "Apocalypse Adjustments - Adamant.esp",
+        "Apocalypse Adjustments - Vokrii.esp",
+        "Apocalypse Adjustments - Vokriinator.esp" 
+    ]
+}
+```
