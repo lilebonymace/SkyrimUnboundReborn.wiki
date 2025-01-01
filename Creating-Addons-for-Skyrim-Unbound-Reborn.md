@@ -2,24 +2,69 @@
 
 Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options and add more locations, armors, weapons, items and spells. The extension framework allows to do that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
 
-### Requirements for addons
+Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though)
+
+## Options that can be added by addons
+- **Locations** - to existing or new location types and holds. Optionally, SUR can run your Papyrus script when teleporting the player to your location, which allows you to do anything you want in addition to teleporting the player: add items, enable/disable objects, complete/advance/start quests, add the player to a faction, etc.
+- **Armors**
+- **Weapons** - to existing or new weapon types and weapon sets
+- **Spells**
+- **Items**
+
+## Requirements for addons
 - **PapyrusUtil** ([SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048) | [LE](https://www.nexusmods.com/skyrim/mods/58705)) is required for addons.
 
-### Addons installation
+## Installation of addons
 - A correctly packed addon is installed like a regular mod.  
 - If the addon has an **.esp**, then of course you must enable it.  
 - Addons are only read once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 - Other than that, you don't need to do anything to enable the addon in SUR.
 
-### Addon files
-An addon made using the SUR extension framework always has a **.json** file in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. This is the main file of the addon that SUR reads and it can be the only file.
+## What addons consist of
+An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon that SUR reads and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
 
 Addons can also have:
-- **.esp**
+- **.esp** plugin
 - Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
-- **.txt** translation files in **Data\interface\translations**
+- **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
 - other types of files (rarely)
 
+## Tools and skills required to create an addon
 
+### xEdit and CK
 
-In most cases creating an addon requires using xEdit﻿ or Creation Kit (xEdit is enough for most things) and some basic mod editing/creation skills.
+In most cases creating an addon requires using [xEdit](https://www.nexusmods.com/skyrimspecialedition/mods/164)﻿ or **Creation Kit** (xEdit is enough for most things) and some basic mod editing/creation skills.
+
+### JSONs
+
+JSON files can be edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** would be better. If you don't know what JSON is, it's basically a special format of a text file, for example:
+
+```json
+{
+    "requirements" : 
+    {
+        "required" : [ "ccBGSSSE001-Fish.esm" ]
+    },
+    "items" :
+    [
+        {
+            "fItem" : "0x84F|ccBGSSSE001-Fish.esm"
+        }
+    ],
+    "armors" :
+    [
+        {
+            "fArmorSet" : "0xB76|ccBGSSSE001-Fish.esm",
+            "sName" : "$SU_FishingClothes",
+            "sType" : "Clothes"
+        }
+    ]
+}
+```
+Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called JSON syntax. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough, since it's very simple, and SUR will display an error in a messagebox when you start a new game if your JSON has syntax errors.
+
+## General notes about SUR JSONs
+- JSON names don't matter and only affect the order in which they are loaded.
+- Option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
+- Due to Papyrus and PapyrusUtil limitations, all names of JSON properties are case-sensitive, but at the same time SUR can't automatically find incorrect case errors for values that are optional, so be careful with this and use the capitalization exactly like in the documentation.
+- Property **__comment** is reserved for comments in JSONs, if you want to add any.
