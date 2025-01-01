@@ -35,7 +35,7 @@ Names of **.esp**/**.esm**/**.esl** plugins (with extensions) that this addon is
 
 ## Examples
 
-The default addon for **Mysticism** (this addon doesn't have its own .esp, it adds spells from MysticismMagic.esp):
+The addon for **Mysticism** (this addon doesn't have its own .esp, it adds spells from MysticismMagic.esp):
 ```json
 "requirements" : 
 {
@@ -51,7 +51,7 @@ The Orc Strongholds addon (this addon comes with an .esp so it's enough to only 
 }
 ```
 
-The default addon for **Balance Adjustments for Apocalypse** and **Balance Adjustments for Apocalypse - Vokrii - Vokriinator**﻿ (this addon adds and removes some spells from **Apocalypse - Magic of Skyrim.esp**, which all of these .esp-s have as a master, but the addon only loads if any of the versions of **Balance Adjustments for Apocalypse** is installed):
+The addon for **Balance Adjustments for Apocalypse** and **Balance Adjustments for Apocalypse - Vokrii - Vokriinator**﻿ (this addon adds and removes some spells from **Apocalypse - Magic of Skyrim.esp**, which all of these .esp-s have as a master, but the addon only loads if any of the versions of **Balance Adjustments for Apocalypse** is installed):
 ```json
 "requirements" : 
 {
