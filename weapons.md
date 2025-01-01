@@ -2,7 +2,7 @@
 
 New weapons (including arrows and bolts). Specific weapons can't be selected from the MCM directly: the player or the randomization selects a weapon type and a weapon set, and SUR chooses a random weapon that belongs to both the weapon type and the weapon set. By default there's only one weapon for each weapon type+set combination, but addons can add more. In fact a weapon doesn't have to belong to a weapon set: if there are no weapons of the selected type that belong to the selected weapon set, the iron and steel sets, a random weapon belonging to this weapon type will be picked.
 
-## Properties:
+## Properties
 
 ### fWeapon : form (required)
 The weapon (a **Weapon**, **Ammo** or **LeveledItem** (leveled list) record).
