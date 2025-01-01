@@ -1,6 +1,6 @@
 # weaponSets : object[] (optional)
 
-New weapon sets. One element of this array is one weapon set option. 
+New weapon sets. One element of this array is one weapon set option. New weapon sets are not included into the randomization, they can only be set as "auto" weapon sets for certain armor sets.
 
 ## Properties
 
