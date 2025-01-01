@@ -137,3 +137,7 @@ The following factions are included in the aforementioned formlists and are ther
     }
 ]
 ```
+
+## Examples
+
+See the Orc Strongholds addon and the **Bruma** addon.
