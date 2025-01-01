@@ -106,7 +106,7 @@ The following factions are included in the aforementioned formlists and are ther
 "locations" :
 [
     {
-        "fLocation " : "0x0|Plugin Name.esp",
+        "fLocation" : "0x0|Plugin Name.esp",
         "sName" : "Location Type Name",
         "sType" : "City/Town/Inn/Wilderness/Border/Docks/Temple/Player Home/Homeless Shelter/Faction Headquarters/Bandit Camp/Warlock Lair/Vampire Lair/Other",
         "fLocationTypeList" : "0x0|Plugin Name.esp",
