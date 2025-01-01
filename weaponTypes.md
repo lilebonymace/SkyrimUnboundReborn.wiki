@@ -1,6 +1,8 @@
 # weaponTypes : object[] (optional)
 
-New weapon types. One element of this array is one weapon type option. 
+New weapon types. One element of this array is one weapon type option. New weapon types can be included into the randomization by adding **AddToRandom** flag.
+
+Staffs can be added via [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs).
 
 ## Properties
 
