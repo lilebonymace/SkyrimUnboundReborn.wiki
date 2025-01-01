@@ -10,11 +10,11 @@ You don't need to specify vanilla plugins or Skyrim Unbound.esp there. You don't
 
 ## Properties:
 
-### required : string array (optional)
+### required : string array (optional) 
 An array of plugin names (with extensions). If any of the listed plugins is not found, the JSON won't be loaded.
 
-### requiredAny : string array (optional)
+### requiredAny : string array (optional) 
 An array of plugin names (with extensions). If none of the listed plugins is found, the JSON won't be loaded.
 
-### incompatible : string array (optional)
+### incompatible : string array (optional) 
 An array of plugin names (with extensions). If any of the listed plugins is found, the JSON won't be loaded.
