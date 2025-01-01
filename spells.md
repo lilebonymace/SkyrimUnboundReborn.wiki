@@ -13,3 +13,37 @@ Spells to remove from SUR. It can only remove vanilla spells and spells added by
 ### illusion : form[] (optional)
 ### restoration : form[] (optional)
 Spells of the corresponding schools to add to SUR. Spell names are extracted automatically.
+
+## Examples
+
+From the **Mysticism** addon:
+```json
+"spells" : 
+{
+    "remove" :
+    [
+        "0x211EB|Skyrim.esm"
+    ],
+    "alteration" : 
+    [
+        "0x3C2436|MysticismMagic.esp",
+        "0x5D175|Skyrim.esm"
+    ],
+    "conjuration" : 
+    [
+        "0x1CE06|Dragonborn.esm",
+        "0x413541|MysticismMagic.esp",
+        "0x4DBA4|Skyrim.esm"
+    ],
+    "illusion" : 
+    [
+        "0x4DEE9|Skyrim.esm"
+    ],
+    "restoration" : 
+    [
+        "0x8C886D|MysticismMagic.esp",
+        "0x7388D3|MysticismMagic.esp",
+        "0x4D3F8|Skyrim.esm"
+    ]
+}
+```
