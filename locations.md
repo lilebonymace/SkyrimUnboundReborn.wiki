@@ -23,10 +23,10 @@ If your location belongs to one of the default holds, this must be the name of t
 If your location belong to an addon-added hold, this is its **FormList** record (the one specified in **fHoldList** of that hold). This property can be used to add locations to holds added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property). Each location must have a hold assigned, whether it's via **sHold**, **fHoldList** or by prefilling your hold formlist.
 
 ### fQuest : form (optional)
-(see Running Scripts) If you need to run a custom script when teleporting the player to this location, you can specify here a custom quest with a custom script that extends SkyrimUnboundLocationAddonScript.
+If you need to run a custom script when teleporting the player to this location, you can specify here your quest with the script. See [Locations with Scripts](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ### sParam : string (optional)
-(see Running Scripts) A custom string parameter passed as **locationParam** to your location script.
+A custom string parameter passed as **locationParam** to your location script. See [Locations with Scripts](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ### sAutoLocalInhabitant : string (optional)
 Sets how **Local Inhabitant = Auto** works for this location. Valid values: **"Region"**, **"Settlement"**. If not set, the location type value will be used (for vanilla location types: **Player Home**, **Homeless Shelter**, **Faction Headquarters** = **"Settlement"**; **Bandit Camp**, **Warlock Lair**, **Vampire Lair** = **"Region"**, others = **"Disabled"**). This property can also be set for a location type, the location value overrides the location type value.
