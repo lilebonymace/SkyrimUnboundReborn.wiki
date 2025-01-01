@@ -36,7 +36,7 @@ For menu-type options only. One element of this array is one option inside the m
 
 ## Template
 
-For Disabled-Enabled-Random-type options:
+For **Disabled-Enabled-Random-type** options:
 ```json
 "items" :
 [
@@ -49,7 +49,7 @@ For Disabled-Enabled-Random-type options:
 ]
 ```
 
-For menu-type options:
+For **menu-type** options:
 ```json
 "items" :
 [
