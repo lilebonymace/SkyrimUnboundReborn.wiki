@@ -6,7 +6,7 @@ It's possible to run a custom Papyrus script when your starting in your location
 
 See the Orc Strongholds addon.
 
-## Steps
+## Getting Started
 
 1. Create (in CK or xEdit) a new **Quest** that will host your script. You don't need to create an actual quest, just an empty invisible quest to attach your script to (this kind of quests are used in most mods that need to run Papyrus scripts that are not attached to specific ingame objects). Though, if your idea includes an actual quest, you can use the same quest (or you can start a different quest from this one).
 
@@ -22,7 +22,14 @@ endFunction
 
 4. Specify the created quest in your JSON in the **fQuest** property. You can set it either on a specific location or on a location type. A single quest can be used for multiple locations or/and location types (but you can use as many quests with their own scripts as you want). If for some location **fQuest** is set both on this location and its location type, only the quest on the location will be used.
 
-5. Now you can write any code you want in your script. 
+5. Now you can write any code you want in your script.
+```papyrus
+function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
+    TeleportPlayer()
+    Utility.Wait(0.1) ; the player is already teleported, but this will wait until the loading screen ends
+    Debug.Messagebox("Hello, world!")
+endFunction
+```
 
 ## Starting and stopping your quest
 
@@ -36,7 +43,7 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
 endFunction
 ```
 
-## SkyrimUnboundLocationAddonScript Specification
+## SkyrimUnboundLocationAddonScript
 
 Your location script must extend this script:
 ```papyrus
