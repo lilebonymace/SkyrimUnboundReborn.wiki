@@ -2,7 +2,7 @@
 
 New locations. One element of this array is one starting location option (like **City** > **Solitude** or **Inn** > **The Winking Skeever**). 
 
-## Properties:
+## Properties
 
 ### fLocation : form (required)
 This can be either an **Object Reference** that the player will be teleported to (a world object, usually an invisible marker like **XMarkerHeading**) or a **FormList** with such references, one of which will be picked randomly (it allows you to have multiple positions for one location, like in the vanilla **City** and **Town** locations). You can use an existing marker (which of course you can only see in **Creation Kit**), but usually you want to place a new marker, this can be done using **Creation Kit** or [Marker Placer](https://www.nexusmods.com/skyrimspecialedition/mods/63437). All references (markers) must be persistent - have **Persistent** flag in their record header or be located in a plugin that is not .esm/ESM-flagged (i recommend to add **Persistent** flag anyway).
