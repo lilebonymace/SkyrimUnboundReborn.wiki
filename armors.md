@@ -13,21 +13,21 @@ There are no limitations on the structure and contents of the armor set list. Th
 In fact you can add any additional items that need to be given with this armor set into it.
 
 ### sName : string (required)
-The name of your armor set.
+The name of this armor set.
 
 ### sType : string (required)
 The armor type of this armor. Valid values: **"Clothes"**, **"Light"**, **"Heavy"**.
 
 ### fAutoWeaponSet : form (optional)
-Allows to specify a weapon set that will be always given with your armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set. Does the same as **fAutoWeaponSetOn** for weapon sets, no need to use both.
+Allows to specify a weapon set that will be always given with this armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set. Does the same as **fAutoWeaponSetOn** for weapon sets, no need to use both.
 
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
-- **"AddToRandom"** - Includes your armor set into the randomization (new armors are not included into the randomization without this flag).
-- **"EntryLevelArmor"** - Includes your armor set into the randomization if **Only Entry-Level Armors** is enabled in the MCM. Does nothing for clothes, since SUR considers any clothes entry-level armor. Requires **AddToRandom** flag.
-- **"NoRandomHood"** - Prevents getting a college hood with your armor set when **Headgear** is set to **Random**.
-- **"NoRandomShield"** - Prevents getting a shield with your armor set when all weapons or **One-Handed Combination** are **Random**. This is not needed for clothes, since shields are not randomly given with clothes.
-- **"MageOutfit"** - Tells SUR that your armor set is mage robes or mage armor. It affects randomization.
+- **"AddToRandom"** - Includes this armor set into the randomization (new armors are not included into the randomization without this flag).
+- **"EntryLevelArmor"** - Includes this armor set into the randomization if **Only Entry-Level Armors** is enabled in the MCM. Does nothing for clothes, since SUR considers any clothes entry-level armor. Requires **AddToRandom** flag.
+- **"NoRandomHood"** - Prevents getting a college hood with this armor set when **Headgear** is set to **Random**.
+- **"NoRandomShield"** - Prevents getting a shield with this armor set when all weapons or **One-Handed Combination** are **Random**. This is not needed for clothes, since shields are not randomly given with clothes.
+- **"MageOutfit"** - Tells SUR that this armor set is mage robes or mage armor. It affects randomization.
 - **"VampireOutfit"** - Only useful with **AddToRandom**. This flag excludes this armor from the randomization if the player is not a vampire.
 
 ## Template
