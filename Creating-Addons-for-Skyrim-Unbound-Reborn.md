@@ -65,8 +65,9 @@ Everything in brackets is specific to SUR and is described in this wiki. The rul
 
 # JSON Structure
 
-## General notes about SUR JSONs
+## General notes about JSONs
 - JSON names don't matter and only affect the order in which they are loaded.
-- Option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
+- If a JSON has JSON syntax errors or many other errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
 - Due to Papyrus and PapyrusUtil limitations, all names of JSON properties are case-sensitive, but at the same time SUR can't automatically find incorrect case errors for values that are optional, so be careful with this and use the capitalization exactly like in the documentation.
 - Property **__comment** is reserved for comments in JSONs, if you want to add any.
+- String values such as option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
