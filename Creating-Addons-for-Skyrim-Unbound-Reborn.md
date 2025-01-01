@@ -63,6 +63,8 @@ JSON files can be edited in any text editor, even the Windows Notepad, though a 
 ```
 Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called JSON syntax. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough, since it's very simple, and SUR will display an error in a messagebox when you start a new game if your JSON has syntax errors.
 
+# JSON Structure
+
 ## General notes about SUR JSONs
 - JSON names don't matter and only affect the order in which they are loaded.
 - Option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
