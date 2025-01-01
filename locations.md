@@ -99,3 +99,41 @@ The following factions are included in the aforementioned formlists and are ther
 - **Bandit Camp**: **BanditFaction**
 - **Warlock Lair**: **WarlockFaction**, **NecromancerFaction**, **WarlockAllyFaction**, **SkeletonFaction**
 - **Vampire Lair**: **VampireFaction**, **VampireThrallFaction**, **DLC1VampireCompanionFaction**, interior-only: **WolfFaction**
+
+## Template
+
+```json
+"locations" :
+[
+    {
+        "fLocation " : "0x0|Plugin Name.esp",
+        "sName" : "Location Type Name",
+        "sType" : "City/Town/Inn/Wilderness/Border/Docks/Temple/Player Home/Homeless Shelter/Faction Headquarters/Bandit Camp/Warlock Lair/Vampire Lair/Other",
+        "fLocationTypeList" : "0x0|Plugin Name.esp",
+        "sHold" : "Eastmarch/Falkreath/Haafingar/Hjaalmarch/The Pale/The Reach/The Rift/Whiterun/Winterhold/Solstheim/Other",
+        "fHoldList" : "0x0|Plugin Name.esp",
+        "fQuest" : "0x0|Plugin Name.esp",
+        "sParam" : "CustomParameter",
+        "sAutoLocalInhabitant" : "Region/Settlement",
+        "sForceLocation" : "Dawnstar/Falkreath/Markarth/Morthal/Riften/Solitude/Whiterun/Windhelm/Winterhold/Raven Rock/Dragon Bridge/Ivarstead/Karthwasten/Riverwood/Rorikstead/Shor's Stone",
+        "iAutoBounty" : [ 250, 2500, 1-100 ],
+        "fAdditionalFriendFactions" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+        "fAdditionalFriendFactionsInteriorOnly" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+        "conditions" : {
+            "never" : 0-1,
+            "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
+            "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
+            "hasSpells": 0-1,
+            "hasWeapon" : 0-1,
+            "hasWeaponOrSpells" : 0-1,
+            "isInArmor" : 0-1,
+            "isInRags" : 0-1,
+            "isVampire" : 0-1,
+            "isWerewolf" : 0-1,
+            "wealthIsOrHigherThan" : 1-4,
+            "wealthIsOrHigherThan" : 1-4
+        },
+        "sFlags" : [ "DisableNearbyPredators", "AlwaysGiveLightIfRandom" ]
+    }
+]
+```
