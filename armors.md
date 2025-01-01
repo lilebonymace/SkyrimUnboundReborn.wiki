@@ -47,7 +47,6 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
 
 ## Examples
 
-A complete JSON:
 1. Whiterun Guard Armor. Not added to randomization.
 2. Forsworn Armor. Not added to randomization. Has flags to prevent getting hoods and shields randomly, because forsworn don't use them.
 3. Chef Clothes. Added to randomization.
