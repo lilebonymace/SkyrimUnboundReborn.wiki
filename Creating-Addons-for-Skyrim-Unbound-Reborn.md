@@ -65,6 +65,8 @@ Everything in brackets is specific to SUR and is described in this wiki. The rul
 
 # JSON Structure
 
+This section describes the structure of SUR addon JSONs.
+
 ## General notes about JSONs
 - JSON names don't matter and only affect the order in which they are loaded.
 - If a JSON has JSON syntax errors or many other errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
