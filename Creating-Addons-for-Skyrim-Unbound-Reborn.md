@@ -94,16 +94,16 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 JSONs can contain the following top-level blocks (objects and arrays):
 
-- [**requirements**](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements)
-- **locationTypes**
-- **holds**
-- **locations**
-- **armors**
-- **weaponSets**
-- **weaponTypes**
-- **weapons**
-- **staffs**
-- **spells**
-- **items**
+- [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements)
+- locationTypes
+- holds
+- locations
+- armors
+- weaponSets
+- weaponTypes
+- weapons
+- staffs
+- spells
+- items
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
