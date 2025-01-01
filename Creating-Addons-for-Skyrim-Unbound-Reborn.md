@@ -12,7 +12,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 - **Items**
 
 ## Requirements for addons
-- **PapyrusUtil** ([SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048) | [LE](https://www.nexusmods.com/skyrim/mods/58705)) is required for addons.
+- **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons.
 
 ## Installation of addons
 - A correctly packed addon is installed like a regular mod.  
