@@ -23,7 +23,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 ## What addons consist of
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon that SUR reads and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
 
-Addons can also have:
+Addons can also have (depending on what the addon does):
 - **.esp** plugin
 - Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
 - **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
