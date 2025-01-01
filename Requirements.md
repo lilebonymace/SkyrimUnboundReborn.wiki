@@ -11,13 +11,13 @@ The **requirements** block specifies requirements of your JSON: **.esp**/**.esm*
 
 ## Properties
 
-### required : string array (optional) 
+### required : string[] (optional) 
 Names of **.esp**/**.esm**/**.esl** plugins (with extensions), all of which are required for this addon. If at least one of these plugins is not found, the JSON won't be loaded.
 
-### requiredAny : string array (optional) 
+### requiredAny : string[] (optional) 
 Names of **.esp**/**.esm**/**.esl** plugins (with extensions), at least one of which is required for this addon. If none of these plugins are found, the JSON won't be loaded.
 
-### incompatible : string array (optional) 
+### incompatible : string[] (optional) 
 Names of **.esp**/**.esm**/**.esl** plugins (with extensions) that this addon is incompatible with. If at least one of these plugins is found, the JSON won't be loaded.
 
 ## Template
