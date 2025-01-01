@@ -6,6 +6,8 @@ New item options. One element of this array is one MCM option. There are two typ
 
 Both types of options are set to **Disabled** by default.
 
+If you want to change what the default item options give, you need not to create an addon but to edit SUR leveled lists.
+
 ## Properties
 
 ### fItem : form (required)
