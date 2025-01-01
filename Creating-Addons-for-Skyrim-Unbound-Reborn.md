@@ -105,8 +105,8 @@ JSONs can contain the following top-level blocks (objects and arrays):
 - [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes)
 - [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds)
 - [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations)
-- armors
-- weaponSets
+- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors)
+- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets)
 - weaponTypes
 - weapons
 - [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells)
