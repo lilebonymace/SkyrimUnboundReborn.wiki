@@ -8,7 +8,7 @@ New weapon sets. One element of this array is one weapon set option.
 You need to create a **FormList** record for your weapon set and specify it here. You can either pre-fill this formlist with all weapons that belong to this set, or keep the formlist empty and make SUR fill it by setting this formlist in **fWeaponSet** for each weapon that belongs to this set (not needed if you fill the formlist yourself).
 
 ### sName : string (required)
-The name of your weapon set.
+The name of this weapon set.
 
 ### fAutoWeaponSetOn : form[] (optional)
 Armor sets (**fArmorSet**) that this weapon set will be set as auto weapon set on. Does the same as **fAutoWeaponSet** for armors, no need to use both.
