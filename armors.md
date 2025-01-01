@@ -2,7 +2,7 @@
 
 New armor sets. One element of this array is one armor set option. 
 
-## Properties:
+## Properties
 
 ### fArmorSet : form (required)
 **LeveledItem** (leveled list) or **Outfit** record that contains this armor set. If a leveled list or outfit containing all the armor parts you need already exists, you can just use it. If it doesn't, you can create a new one in xEdit or CK. Yes, you can't just list armor parts in JSON.
