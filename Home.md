@@ -28,7 +28,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
 
 Addons can also have (depending on what the addon does):
-- **.esp** plugin
+- **.esp** plugin. The naming scheme for official addons is **Skyrim Unbound Addon - \<Addon Name\>.esp**, but the name of the .esp doesn't really matter.
 - Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
 - **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
 - other types of files (rarely)
@@ -103,7 +103,7 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 ## Structure
 
-JSONs can contain the following top-level blocks (objects and arrays):
+JSONs can contain the following top-level blocks (objects and arrays of objects):
 
 - [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements)
 - [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes)
@@ -118,3 +118,5 @@ JSONs can contain the following top-level blocks (objects and arrays):
 - [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
+
+[requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) is used for any addons, so i recommend you check it. You can probably tell what options the other blocks allow you to add, so check those that you need for your addon.
