@@ -13,7 +13,7 @@ The name of this location. If the name is not set, SUR will try to automatically
 ### sType : string (optional)
 If your location belongs to one of the default types, this must be the name of that type. **Jail** locations can't be added this way, they are created automatically for addon-added holds. Valid values: **"City"**, **"Town"**, **"Inn"**, **"Wilderness"**, **"Border"**, **"Docks"**, **"Temple"**, **"Player Home"**, **"Homeless Shelter"**, **"Faction Headquarters"**, **"Bandit Camp"**, **"Warlock Lair"**, **"Vampire Lair"**, **"Other"**. **Other** can be used if your location doesn't belong to any of the default types and you don't want to create a new one. See notes about default location types.
 
-### fLocationTypeLists : form (optional)
+### fLocationTypeList : form (optional)
 If your location belongs to an addon-added location type, this is its **FormList** record (the one specified in **fLocationTypeList** of that location type). This property can be used to add locations to location types added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
 
 ### sHold : string (optional)
