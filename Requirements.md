@@ -9,7 +9,7 @@ The **requirements** block specifies requirements of your JSON: **.esp**/**.esm*
 
 # requirements : object (optional)
 
-## Properties:
+## Properties
 
 ### required : string array (optional) 
 Names of **.esp**/**.esm**/**.esl** plugins (with extensions), all of which are required for this addon. If at least one of these plugins is not found, the JSON won't be loaded.
