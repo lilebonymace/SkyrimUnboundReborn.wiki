@@ -119,4 +119,4 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
-[requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) is used for any addons, so i recommend you check it. You can probably tell what options the other blocks allow you to add by their name. Check those that you need for your addon.
+[requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) is used for any addons, so i recommend you check it. You can probably tell what options the other blocks allow you to add by their names. Check those that you need for your addon.
