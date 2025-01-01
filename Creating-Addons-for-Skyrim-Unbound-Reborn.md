@@ -20,6 +20,13 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 - Addons are only read once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 - Other than that, you don't need to do anything to enable the addon in SUR.
 
+## Examples
+
+At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list that includes most of the addons available:
+- SUR comes with some addons that are always installed. You can find them in **Data\SKSE\Plugins\SkyrimUnbound\Addons**.
+- SUR has some addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they are in the **addons** folder.
+- There are also some third-party addons.
+
 ## What addons consist of
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
 
@@ -62,13 +69,6 @@ JSON files can be created or edited in any text editor, even the Windows Notepad
 }
 ```
 Everything in brackets is specific to SUR and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
-
-## Examples
-
-At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list that includes most of the addons available:
-- SUR comes with some addons that are always installed. You can find them in **Data\SKSE\Plugins\SkyrimUnbound\Addons**.
-- SUR has some addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they are in the **addons** folder.
-- There are also some third-party addons.
 
 # Addon JSONs
 
