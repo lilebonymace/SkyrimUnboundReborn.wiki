@@ -24,6 +24,18 @@ endFunction
 
 5. Now you can write any code you want in your script. 
 
+## Starting and stopping your quest
+
+When creating a new quest in CK, the **Start Game Enabled** flag is checked by default. It's recommended to uncheck it if you don't need it - SUR will start your quest if it isn't started yet. 
+
+It's also recommended to stop your quest once everything is done if you don't need it to be running. To do this, call **Stop()** in the last line of the **PrepareStart** function. This way your quest and script will only work when they're needed.
+```papyrus
+function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
+    ; do stuff
+    Stop()
+endFunction
+```
+
 ## SkyrimUnboundLocationAddonScript Specification
 
 Your location script must extend this script:
@@ -38,14 +50,12 @@ SkyrimUnboundLocationAddonScript has two callback functions called by SUR, you n
 SkyrimUnboundLocationAddonScript provides the following functions that you can use in your script:
 - **TeleportPlayer**
 
-### function PrepareStart
+### PrepareStart
 ```papyrus
 function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
 endFunction
 ```
-A callback function called by SUR before teleporting the player to the selected strarting location. The player gets teleported when one of two things happen:
-1. your **PrepareStart** function returns (finishes running)
-2. your script calls **TeleportPlayer** while **PrepareStart** is running
+A callback function called by SUR before teleporting the player to the selected strarting location. The player gets teleported after your **PrepareStart** function returns (finishes running). You can also call **TeleportPlayer** while **PrepareStart** is running so that all the code after **TeleportPlayer** is run after the player is teleported.
 
 **Parameters:**
 - **ObjectReference teleportMarker**. This is the reference (the marker) that the player is being teleported to (the one you specified in **fLocation** on your location).
@@ -84,7 +94,7 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
 endFunction
 ```
 
-### function TeleportPlayer
+### TeleportPlayer
 ```papyrus
 function TeleportPlayer()
 ```
@@ -103,7 +113,7 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
 endFunction
 ```
 
-### function AfterTeleportationSync
+### AfterTeleportationSync
 ```papyrus
 function AfterTeleportationSync(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
 endFunction
@@ -111,13 +121,6 @@ endFunction
 
 A callback function called by SUR after teleporting the player to the selected strarting location, but before doing anything that it does after the teleportation: enabling controls, advancing the stage of SkyrimUnbound quest, etc. SUR will wait for this function to return before doing anything, i.e. it's run synchronously with the SUR script. 
 
-If you need to run some code after teleporting the player, in most cases it's better to write it inside **PrepareStart** and call **TeleportPlayer** before that code. When you call **TeleportPlayer**, SUR doesn't wait for **PrepareStart** to return before doing anything after the teleportation, i.e. that code in your script is run asynchronously with the SUR script. This is the desired behavior in most cases. 
-
-One case in which you may want to use **AfterTeleportationSync** instead of that is if you want to show some messagebox or menu to the player after the start. If the player has other mods that add menus that pop up after the game start (like class selection), these menus will interfere with yours. For such cases there's AfterTeleportationSync() function. However it only works for mods that wait until the SkyrimUnbound quest is at a certain stage or until the controls are enabled.
+If you need to run some code after teleporting the player, in most cases it's better to write it inside **PrepareStart** and call **TeleportPlayer** before that code. When you call **TeleportPlayer**, SUR doesn't wait for **PrepareStart** to return before doing anything after the teleportation, i.e. that code in your script is run asynchronously with the SUR script. This is the desired behavior in most cases. One case in which you may want to use **AfterTeleportationSync** instead of that is if you want to show some messagebox or menu to the player after the start. If the player has other mods that add menus that pop up after the game start (like class selection), these menus will interfere with yours. For such cases there's AfterTeleportationSync() function. However it only helps with mods that wait until the SkyrimUnbound quest is at a certain stage or until the controls are enabled.
 
 **Parameters**: Same as in **PrepareStart**.
-
-Notes
-
-Starting and stopping your quest
-When creating a new quest in CK the "Start Game Enabled" flag is set. It's recommended to uncheck it, SUR will start your quest if it isn't started yet. It's also recommended to stop your quest once everything is done, unless you need it to be running. To do this, call Stop() in the last line of the PrepareStart function. This way your quest and script will only work when they're needed.
