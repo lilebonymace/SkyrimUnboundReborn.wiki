@@ -12,3 +12,16 @@ The name of this hold.
 
 ### fCrimeFaction : form (optional)
 A **Faction** record, the **"Crime Faction"** of this hold (the faction reponsible for tracking crimes in this hold that should already exist in the mod that you're making the addon for). Specifying this property enables the **Bounty** option for this hold and automatically generates a **Jail** location for it.
+
+## Template
+
+```json
+"holds" :
+[
+    {
+        "fHoldList" : "0x0|Plugin Name.esp",
+        "sName" : "Hold Name",
+        "fCrimeFaction" : "0x0|Plugin Name.esp"
+    }
+]
+```
