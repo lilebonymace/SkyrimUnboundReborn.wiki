@@ -20,7 +20,7 @@ If you need to run a custom script when teleporting the player to locations of t
 A custom string parameter passed as **locationTypeParam** to your location script. See [Locations with Scripts](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ### sAutoLocalInhabitant : string (optional)
-Sets how **Local Inhabitant = Auto** works for locations of this type. Valid values: **"Region"**, **"Settlement"**. If not set, it's **"Disabled"**. This property can also be set for a specific location, the location value overrides the location type value.
+Sets how **Local Inhabitant = Auto** works for locations of this type. Valid values: **"Region"**, **"Settlement"**. If not set, it's **"Disabled"**. This property can also be set for a specific location, the location value overrides the location type value. Also check [Local Inhabitant for mod-added settlements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations#local-inhabitant-for-mod-added-settlements).
 
 ### iAutoBounty : integer[] (optional)
 Enables the **Auto Bounty** feature for this location type. Contains 3 elements: the minimum bounty, the maximum bounty and the bounty chance in %. You can set -1 as the minimum and/or maximum bounty to use the default bounty (the one used for bandit camps). Example: 60% chance of a bounty between 250 and 2500 septims:
