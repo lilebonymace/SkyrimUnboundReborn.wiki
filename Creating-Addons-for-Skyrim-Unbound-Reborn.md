@@ -22,7 +22,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 
 ## Examples
 
-At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list that includes most of the addons available:
+At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons:
 - SUR comes with some addons that are always installed. You can find them in **Data\SKSE\Plugins\SkyrimUnbound\Addons**.
 - SUR has some addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they are in the **addons** folder.
 - There are also some third-party addons.
