@@ -92,3 +92,7 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
     }
 ]
 ```
+
+## Examples
+
+See the Orc Strongholds addon.
