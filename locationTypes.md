@@ -1,6 +1,6 @@
 # locationTypes : object[] (optional)
 
-New location types. One element of this array is one location type (like **City** or **Inn**). 
+New location types. One element of this array is one location type (like **City** or **Inn**). New location types are included into the randomization, and you can also add randomization conditions.
 
 ## Properties
 
