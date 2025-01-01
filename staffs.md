@@ -1,6 +1,6 @@
 # staffs : object (optional)
 
-Allows to add new staffs to SUR or remove existing staffs.
+Allows to add new staffs to SUR or remove existing staffs. New staffs are included into the randomization.
 
 ## Properties
 
