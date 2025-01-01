@@ -1,4 +1,4 @@
-This wiki contains all documentation for the extension framework of [Skyrim Unbound Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/27962).
+This wiki contains documentation for the extension framework of [Skyrim Unbound Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/27962).
 
 The mod is avaiable on **NexusMods**:
 - SE https://www.nexusmods.com/skyrimspecialedition/mods/27962
