@@ -67,24 +67,6 @@ Everything in brackets is specific to SUR and is described in this wiki. The rul
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
 
-## Structure
-
-JSONs can contain the following top-level blocks (objects and arrays):
-
-- **requirements**
-- **locationTypes**
-- **holds**
-- **locations**
-- **armors**
-- **weaponSets**
-- **weaponTypes**
-- **weapons**
-- **staffs**
-- **spells**
-- **items**
-
-All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
-
 ## General notes about JSONs
 - JSON names don't matter and only affect the order in which they are loaded.
 - If a JSON has JSON invalid syntax or errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
@@ -108,5 +90,20 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 ```
 <ins>**This is the only format supported on LE**</ins>, since the LE version of PapyrusUtil is outdated and doesn't support the hexadecimal format.
 
+## Structure
 
+JSONs can contain the following top-level blocks (objects and arrays):
 
+- **requirements**
+- **locationTypes**
+- **holds**
+- **locations**
+- **armors**
+- **weaponSets**
+- **weaponTypes**
+- **weapons**
+- **staffs**
+- **spells**
+- **items**
+
+All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
