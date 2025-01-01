@@ -25,3 +25,6 @@ A **Faction** record, the **"Crime Faction"** of this hold (the faction reponsib
     }
 ]
 ```
+
+## Examples
+See the **Bruma** addon.
