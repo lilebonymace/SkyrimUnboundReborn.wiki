@@ -1,6 +1,6 @@
 # armors : object[] (optional)
 
-New armor sets. One element of this array is one armor set option. New armors are not included in the randomization, unless you set **AddToRandom** flag.
+New armor sets. One element of this array is one armor set option. New armors are not included into the randomization, unless you set **AddToRandom** flag.
 
 If you want to add variants to the default armor sets or change them in any other way, you need not to create an addon but to edit SUR leveled lists. 
 
