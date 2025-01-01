@@ -78,3 +78,24 @@ An example for a location that is by some reason only fits noble breton or high 
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"DisableNearbyPredators"** : Enables the default auto predators disabler script for this location. It automatically disables nearby predators in a certain radius from the player when the player is teleported. It only disables actors that have **ActorTypeAnimal** keyword and are in one of the following factions: **PredatorFaction**, **SkeeverFaction**, **TrollFaction**. It's always automatically enabled for **Wilderness** locations, you don't need to add this flag to them.
 - **"AlwaysGiveLightIfRandom"** : By default when the light (torch/lantern) is set to **Random**, SUR gives the player a light with 100% chance if the player spawns inside an interior, the parent location of which has **LocTypeDungeon** keyword, if the player is not a vampire, doesn't have **Candlelight** or **Magelight** spell. This flag allows to enable this feature for other locations.
+
+## Notes about some default location types
+
+### Wilderness
+Nearby predators are automatically disabled for wilderness locations, as if the **DisableNearbyPredators** flag was set for them.
+
+### Bandit Camp, Warlock Lair and Vampire Lair
+All the faction management is handled automatically for all locations of these types, including addon-added ones, however the method used only works correctly for locations that met certain conditions.
+To better understand these limitations, you need to know how it works. It needs to detect the NPCs in the starting location. If the player starts in an interior, it follows the player through any number of interior cells, detecting NPCs in these cells. Once the player reaches an exterior or if the player started in an exterior, it detects NPCs in a certain area around the player and stops. Therefore, there are the following limitations:
+1) If the location has a single interior cell, the player must start in that interior.
+2) If the location has multiple interior cells, all the interior cells must be connected in a chain that looks like Exterior > Interior > Interior, where there's only one way you can get from one end to the other end, and the player must start in the final/farthest interior cell, so that the player always goes from that cell through all the other interior cells and all of them are loaded before exiting to the exterior.
+3) If the location has interior cell(s) and multiple entrances to the interior, these entrances must not be too far from each other in the exterior.
+4) If the locations only has an exterior, then it's fine (if it's not too big).
+
+This limits where the starting marker can be placed and doesn't allow to use locations with complex cell structures such as most forts.
+
+Only NPCs that have at least one faction from the corresponding SUR formlist (**BanditCamp/WalorkLair/VampireLairFactions(InteriorOnly)**) are made friends with the player. If enemies in your location use unique factions, specify them via the **fAdditionalFriendFactions**/**fAdditionalFriendFactionsInteriorOnly** property.
+The following factions are included in the aforementioned formlists and are therefore work by default:
+- **Bandit Camp**: **BanditFaction**
+- **Warlock Lair**: **WarlockFaction**, **NecromancerFaction**, **WarlockAllyFaction**, **SkeletonFaction**
+- **Vampire Lair**: **VampireFaction**, **VampireThrallFaction**, **DLC1VampireCompanionFaction**, interior-only: **WolfFaction**
