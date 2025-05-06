@@ -117,11 +117,15 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
+The number of elements inside each block will be the number of options of that type that you want to add. For each element (option) there are properties (parameters) that you must ("required") or can ("optional") specify.
+
+These wiki pages have the following main sections:
+    * **Properties** - All the parameters that you must or can specify for each element
+    * **Template** - JSON code with all properties that's easy to copy into your JSON and customize
+    * **Examples**
+
 ## How to create an addon
 1. Read this wiki page.
 2. Create an empty .json for your addon according to it.
 3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-4. Add the blocks from the list above for the types of options that you want to add and read the correposing wiki pages. The number of elements inside each block will be the number of options of that type that you want to add. These wiki pages have the following main sections:
-    * **Properties** - All the parameters that you must or can specify
-    * **Template** - JSON code with all properties that's easy to copy into your JSON and customize
-    * **Examples**
+4. Add the blocks from the list above for the types of options that you want to add and read the correposing wiki pages. 
