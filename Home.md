@@ -136,7 +136,7 @@ These wiki pages have the following main sections:
 3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
 4. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
 
-You can also start with this template:
+You can also start with this template (remove everything you don't need):
 
 ```json
 {
