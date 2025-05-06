@@ -121,7 +121,7 @@ All of them are optional (only add the ones you need). The order of these blocks
 1. Read this wiki page.
 2. Create the .json for your addon.
 3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-4. Add the blocks from the list above for the types of options that you want to add and check the correposing wiki pages. The number of elements inside each block will be the number of options of that type that you want to add. These wiki pages have the following sections:
-    - **Properties** - check to set up your options correctly. 
-    - **Template** - JSON code with all properties that's easy to copy into your JSON and customize.
-    - **Examples**
+4. Add the blocks from the list above for the types of options that you want to add and check the correposing wiki pages. The number of elements inside each block will be the number of options of that type that you want to add. These wiki pages have the following main sections:
+    * **Properties** - check to set up your options correctly. 
+    * **Template** - JSON code with all properties that's easy to copy into your JSON and customize.
+    * **Examples**
