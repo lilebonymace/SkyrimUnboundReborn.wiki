@@ -122,14 +122,21 @@ For each element (option) there are properties (parameters) that you must ("requ
 
 These wiki pages have the following main sections:
 - **Properties** - All the parameters that you must or can specify for each element
-- **Template** - JSON code with all properties that's easy to copy into your JSON and customize
+- **Template** - JSON code with all properties that's easy to copy into your JSON and customize (remove unnecessary properties and change values)
 - **Examples**
 
 ## How to create an addon
 1. Read this wiki page.
 2. Create an empty .json for your addon according to it.
-3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-4. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
+3. Add brackets
+```json
+{
+
+}
+```
+4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+5. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
+You can also use the temple below.
 
 ## Addon Template
 
