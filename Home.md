@@ -139,13 +139,11 @@ You can also start with this template (remove everything you don't need):
 
 ```json
 {
+    "requirements" : 
     {
-        "requirements" : 
-        {
-            "required" : [ "Plugin Name 1.esp", "Plugin Name 2.esp" ],
-            "requiredAny" : [ "Plugin Name 3.esp", "Plugin Name 4.esp" ],
-            "incompatible" : [ "Plugin Name 5.esp", "Plugin Name 6.esp" ]
-        }
+        "required" : [ "Plugin Name 1.esp", "Plugin Name 2.esp" ],
+        "requiredAny" : [ "Plugin Name 3.esp", "Plugin Name 4.esp" ],
+        "incompatible" : [ "Plugin Name 5.esp", "Plugin Name 6.esp" ]
     },
     "locationTypes" :
     [
