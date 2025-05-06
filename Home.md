@@ -149,7 +149,7 @@ You can also use the temple below.
             "requiredAny" : [ "Plugin Name 3.esp", "Plugin Name 4.esp" ],
             "incompatible" : [ "Plugin Name 5.esp", "Plugin Name 6.esp" ]
         }
-    }
+    },
     "locationTypes" :
     [
 
