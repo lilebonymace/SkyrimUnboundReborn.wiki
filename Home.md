@@ -130,3 +130,58 @@ These wiki pages have the following main sections:
 2. Create an empty .json for your addon according to it.
 3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
 4. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
+
+## Addon Template
+
+```json
+{
+    {
+        "requirements" : 
+        {
+            "required" : [ "Plugin Name 1.esp", "Plugin Name 2.esp" ],
+            "requiredAny" : [ "Plugin Name 3.esp", "Plugin Name 4.esp" ],
+            "incompatible" : [ "Plugin Name 5.esp", "Plugin Name 6.esp" ]
+        }
+    }
+    "locationTypes" :
+    [
+        ...
+    ],
+    "holds" :
+    [
+        ...
+    ],
+    "locations" :
+    [
+        ...
+    ],
+    "armors" :
+    [
+        ...
+    ],
+    "weaponSets" :
+    [
+        ...
+    ],
+    "weaponTypes" :
+    [
+        ...
+    ],
+    "weapons" :
+    [
+        ...
+    ],
+    "spells" :
+    {
+        ...
+    },
+    "staffs" :
+    {
+        ...
+    },
+    "items" :
+    [
+        ...
+    ]
+}
+```
