@@ -19,10 +19,8 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 - **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons.
 
 ## Installation of addons
-- A correctly packed addon is installed like a regular mod.  
-- If the addon has an **.esp**, then of course you must enable it.  
+- A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and SUR will add all the options from your addon.  
 - Addons are only read once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
-- Other than that, you don't need to do anything to enable the addon in SUR.
 
 ## What addons consist of
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
