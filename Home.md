@@ -127,15 +127,14 @@ These wiki pages have the following main sections:
 
 ## How to create an addon
 1. Read this wiki page.
-2. Create an empty .json for your addon according to it.
-3. Add brackets
+2. Create an empty .json for your addon:
 ```json
 {
 
 }
 ```
-4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-5. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
+3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+4. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. 
 You can also use the temple below.
 
 ## Addon Template
