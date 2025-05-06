@@ -115,10 +115,10 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 - [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs)
 - [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items)
 
-- All of them are optional (only add the ones you need). 
-- The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
-- The number of elements inside each block will be the number of options of that type that you want to add. 
-- For each element (option) there are properties (parameters) that you must ("required") or can ("optional") specify.
+* All of them are optional (only add the ones you need). 
+* The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
+* The number of elements inside each block will be the number of options of that type that you want to add. 
+* For each element (option) there are properties (parameters) that you must ("required") or can ("optional") specify.
 
 These wiki pages have the following main sections:
 - **Properties** - All the parameters that you must or can specify for each element
