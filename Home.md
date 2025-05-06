@@ -6,7 +6,7 @@ This wiki contains documentation for the extension framework of **Skyrim Unbound
 
 Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options and add more locations, armors, weapons, items and spells. The extension framework allows to do that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
 
-Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though)
+Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
 
 ## Options that can be added by addons
 - **Locations** - to existing or new location types and holds. Optionally, SUR can run your Papyrus script when teleporting the player to your location, which allows you to do anything you want in addition to teleporting the player: add items, enable/disable objects, complete/advance/start quests, add the player to a faction, etc.
@@ -117,4 +117,11 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
-[requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) is used for any addons, so i recommend you check it. You can probably tell what options the other blocks allow you to add by their names. Check those that you need for your addon.
+## How to create an addon
+1. Read this wiki page.
+2. Create the .json for your addon.
+3. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+4. Add the blocks from the list above for the types of options that you want to add and check the correposing wiki pages. The number of elements inside each block will be the number of options of that type that you want to add. These wiki pages have the following sections:
+- **Properties** - check to set up your options correctly. 
+- **Template** - JSON code with all properties that's easy to copy into your JSON and customize.
+- **Examples**
