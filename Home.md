@@ -19,7 +19,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 - **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons.
 
 ## Installation of addons
-- A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and SUR will add all the options from your addon.  
+- A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
 - Addons are only read once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
 ## What addons consist of
