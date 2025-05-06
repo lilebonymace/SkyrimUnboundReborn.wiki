@@ -145,43 +145,43 @@ These wiki pages have the following main sections:
     }
     "locationTypes" :
     [
-        ...
+
     ],
     "holds" :
     [
-        ...
+
     ],
     "locations" :
     [
-        ...
+
     ],
     "armors" :
     [
-        ...
+
     ],
     "weaponSets" :
     [
-        ...
+
     ],
     "weaponTypes" :
     [
-        ...
+
     ],
     "weapons" :
     [
-        ...
+
     ],
     "spells" :
     {
-        ...
+
     },
     "staffs" :
     {
-        ...
+
     },
     "items" :
     [
-        ...
+
     ]
 }
 ```
