@@ -95,7 +95,7 @@ To better understand these limitations, you need to know how it works. It needs 
 This limits where the starting marker can be placed and doesn't allow to use locations with complex cell structures such as most forts.
 
 Only NPCs that have at least one faction from the corresponding SUR formlist (**BanditCamp/WalorkLair/VampireLairFactions(InteriorOnly)**) are made friends with the player. If enemies in your location use unique factions, specify them via the **fAdditionalFriendFactions**/**fAdditionalFriendFactionsInteriorOnly** property.
-The following factions are included in the aforementioned formlists and are therefore work by default:
+The following factions are already included in these formlists and therefore work by default:
 - **Bandit Camp**: **BanditFaction**
 - **Warlock Lair**: **WarlockFaction**, **NecromancerFaction**, **WarlockAllyFaction**, **SkeletonFaction**
 - **Vampire Lair**: **VampireFaction**, **VampireThrallFaction**, **DLC1VampireCompanionFaction**, interior-only: **WolfFaction**
