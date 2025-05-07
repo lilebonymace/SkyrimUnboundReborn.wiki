@@ -94,9 +94,6 @@ At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition
 # Addon JSONs
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
-
-## Notes
-
 - JSON names don't matter and only affect the order in which they are loaded.
 - If a JSON has JSON invalid syntax or errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
 - Due to Papyrus and PapyrusUtil limitations, all names of JSON properties are case-sensitive, but at the same time SUR can't automatically find incorrect case errors for values that are optional, so be careful with this and use the capitalization exactly like in the documentation.
