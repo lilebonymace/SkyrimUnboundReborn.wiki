@@ -2,7 +2,7 @@ This wiki contains documentation for the extension framework of **Skyrim Unbound
 
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
 
-# About addons
+# About the extension framework
 
 Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options.
 
