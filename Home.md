@@ -103,17 +103,17 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 JSONs can contain the following top-level blocks (objects and arrays of objects):
 
-- [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements)
-- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes)
-- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds)
-- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations)
-- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors)
-- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets)
-- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes)
-- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons)
-- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells)
-- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs)
-- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items)
+- [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) - Required and incompatible plugins for this JSON
+- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - New location types
+- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds) - New holds
+- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) - New locations
+- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors) - New armors
+- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets) - New weapon sets
+- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes) - New weapon types
+- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons) - New weapons
+- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - New spells
+- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - New staffs
+- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - New items
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
