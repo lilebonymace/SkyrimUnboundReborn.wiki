@@ -120,7 +120,7 @@ JSONs can contain the following top-level blocks. All of them are optional (only
 
 ## Template
 
-A template for the top-level structure (remove blocks that you don't need):
+A template for the top-level structure (remove the blocks that you don't need):
 ```json
 {
     "requirements" : 
