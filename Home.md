@@ -25,7 +25,7 @@ Addons can also remove existing spells and staffs.
 - A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
 - SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
-## What addons consist of
+## Addons structure
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
 
 Addons can also have (depending on what the addon does):
@@ -79,7 +79,8 @@ Everything in commas here is specific to SUR addons and is described in this wik
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
 
-General notes:
+## Notes
+
 - JSON names don't matter and only affect the order in which they are loaded.
 - If a JSON has JSON invalid syntax or errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
 - Due to Papyrus and PapyrusUtil limitations, all names of JSON properties are case-sensitive, but at the same time SUR can't automatically find incorrect case errors for values that are optional, so be careful with this and use the capitalization exactly like in the documentation.
