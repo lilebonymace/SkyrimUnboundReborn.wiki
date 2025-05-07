@@ -26,7 +26,7 @@ Addons can also remove existing spells and staffs.
 - SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
 ## What addons consist of
-An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
+An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
 
 Addons can also have (depending on what the addon does):
 - **.esp** plugin. The naming scheme for official addons is **Skyrim Unbound Addon - \<Addon Name\>.esp**, but the name of the .esp doesn't really matter.
@@ -130,6 +130,7 @@ All of them are optional (only add the ones you need). The order of these blocks
 ```
 3. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. If necessary, create an .esp, Papyrus scripts or other files.
 4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+5. If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
 
 You can also start with this template (remove everything you don't need):
 
