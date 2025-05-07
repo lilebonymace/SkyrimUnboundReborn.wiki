@@ -34,14 +34,9 @@ Addons can also have (depending on what the addon does):
 - **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
 - any other types of files that you may need (rarely)
 
-## Examples
+# How to create an addon
 
-At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
-- Addons that are always installed, like addons for popular spell packs.
-- Addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they will be in the **addons** folder.
-- Addons made by the community.
-
-## Tools and skills required to create an addon
+## Required tools and skills
 
 ### xEdit and CK
 
@@ -75,7 +70,7 @@ JSON files can be created or edited in any text editor, even the Windows Notepad
 ```
 Everything in commas here is specific to SUR addons and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
 
-# How to create an addon
+## Steps to create an addon
 
 1. Read this wiki page to the end (this is not the end).
 
@@ -93,6 +88,13 @@ If necessary, create other files, such as an .esp or Papyrus scripts.
 4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
 
 5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
+
+## Examples
+
+At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
+- Addons that are always installed, like addons for popular spell packs.
+- Addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they will be in the **addons** folder.
+- Addons made by the community.
 
 # Addon JSONs
 
