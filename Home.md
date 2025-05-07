@@ -105,7 +105,7 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 ## Structure
 
-JSONs can contain the following top-level blocks (objects and arrays of objects):
+JSONs can contain the following top-level blocks. All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
 - [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) - Required and incompatible plugins for this JSON
 - [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - Allows to add new location types
@@ -118,8 +118,6 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 - [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - Allows to add new spells and remove existing spells
 - [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - Allows to add new staffs and remove existing staffs
 - [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - Allows to add new items
-
-All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
 ## Template
 
