@@ -25,6 +25,8 @@ Addons can also remove existing spells and staffs.
 - A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
 - SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
+# How to create an addon
+
 ## Addon structure
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
 
@@ -33,8 +35,6 @@ Addons can also have (depending on what the addon does):
 - Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
 - **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
 - any other types of files that you may need (rarely)
-
-# How to create an addon
 
 ## Required tools and skills
 
@@ -89,7 +89,7 @@ If necessary, create other files, such as an .esp or Papyrus scripts.
 
 5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
 
-## Examples
+## Addon examples
 
 At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
 - Addons that are always installed, like addons for popular spell packs.
