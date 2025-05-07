@@ -28,11 +28,7 @@ The extension framework allows to do all of that relatively easy and without edi
 
 ## Required tools and skills
 
-### xEdit and CK
-
-In most cases creating an addon requires using [xEdit](https://www.nexusmods.com/skyrimspecialedition/mods/164)﻿ or **Creation Kit** (xEdit is enough for most things) and some basic mod editing/creation skills.
-
-### JSONs
+In most cases creating an addon requires using **xEdit** ([LE](https://www.nexusmods.com/skyrim/mods/25859) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/164)﻿) or **Creation Kit** (xEdit is enough for most things) and some basic mod editing/creation skills.
 
 You'll have to work with .json files. JSON files can be created or edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** is preferred. If you don't know what JSON is, it's basically a special format of a text file, for example:
 
