@@ -8,19 +8,21 @@ Skyrim Unbound Reborn provides an extension framework that allows users to creat
 
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
 
-## Options that can be added by addons
+## What addons can do
+Addons can add more starting options:
 - **Locations** - to existing or new location types and holds. Optionally, SUR can run your Papyrus script when teleporting the player to your location, which allows you to do anything you want in addition to teleporting the player: add items, enable/disable objects, complete/advance/start quests, add the player to a faction, etc.
 - **Armors**
 - **Weapons** - to existing or new weapon types and weapon sets
 - **Spells**
 - **Items**
+Addons can also remove existing spells and staffs.
 
 ## Requirements for addons
 - **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons.
 
-## Installation of addons
+## How to install addons
 - A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
-- Addons are only read once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
+- SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
 ## What addons consist of
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file. If you publish your addon, please include the required folders into your archive, so that users can install your mod with a mod-manager without putting the .json into the correct folder manually.
@@ -104,16 +106,16 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 JSONs can contain the following top-level blocks (objects and arrays of objects):
 
 - [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) - Required and incompatible plugins for this JSON
-- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - New location types
-- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds) - New holds
-- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) - New locations
-- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors) - New armors
-- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets) - New weapon sets
-- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes) - New weapon types
-- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons) - New weapons
-- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - New spells
-- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - New staffs
-- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - New items
+- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - New location types to add
+- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds) - New holds to add
+- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) - New locations to add
+- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors) - New armors to add
+- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets) - New weapon sets to add
+- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes) - New weapon types to add
+- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons) - New weapons to add (except staffs)
+- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - New spells to add and existing spells to remove
+- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - New staffs to add and existing staffs to remove
+- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - New items to add
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
