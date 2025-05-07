@@ -105,7 +105,7 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 
 ## Structure
 
-JSONs can contain the following top-level blocks. All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
+JSONs can contain the following top-level blocks. All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter.
 
 - [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) - Required and incompatible plugins for this JSON
 - [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - Allows to add new location types
