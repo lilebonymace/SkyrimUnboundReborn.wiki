@@ -19,7 +19,7 @@ Addons can also remove existing spells and staffs.
 
 The extension framework allows to do all of that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
 
-## How to use and install addons
+## How to use addons
 - **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons to work.
 - A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
 - SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
