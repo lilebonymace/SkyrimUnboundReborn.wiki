@@ -79,7 +79,7 @@ Everything in commas here is specific to SUR addons and is described in this wik
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
 
-### Notes
+## Notes
 
 - JSON names don't matter and only affect the order in which they are loaded.
 - If a JSON has JSON invalid syntax or errors, such as missing required properties, incorrect types, unknown properties, etc., SUR will let you know by showing an error in a messagebox when loading addons (when you start a new game).
@@ -87,7 +87,7 @@ Your addon must have a **.json** file (or multiple files, if you want) in **Data
 - Property **__comment** is reserved for comments in JSONs, if you want to add any.
 - String values such as option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
 
-### Referencing forms (records) in JSON
+## Referencing forms (records) in JSON
 
 Game forms (records) are referenced in JSONs using a string in a special format. For example:
 ```
