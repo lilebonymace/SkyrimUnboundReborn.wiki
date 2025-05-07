@@ -184,7 +184,9 @@ A template for the top-level structure (remove blocks that you don't need):
 }
 ```
 
-3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. For example, if you're going to add a new location, you'll need the [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need the [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block. If necessary, create other files, such as an .esp or Papyrus scripts.
+3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. 
+For example, if you're going to add a new location, you'll need the [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need the [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block. 
+If necessary, create other files, such as an .esp or Papyrus scripts.
 
 4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
 
