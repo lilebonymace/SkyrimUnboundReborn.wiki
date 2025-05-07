@@ -182,7 +182,7 @@ A template for the top-level structure (remove blocks that you don't need):
 }
 ```
 
-3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) and fill them according to their wiki pages.\
+3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) to your JSON and fill them according to their wiki pages.\
 For example, if you're going to add a new location, you'll need a [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need a [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block as well.\
 If necessary, create other files, such as an .esp or Papyrus scripts.
 
