@@ -96,7 +96,7 @@ Game forms (records) are referenced in JSONs using a string in a special format.
 - **801** - the FormID of the record without the load order prefix (the load order prefix is the first 2 digits of the FormID, or the first 5 digits (FExxx) if the plugin is .esl or ESL-flagged). The leading zeros can be removed. In this example: the full FormID - 04000801, after removing the load order prefix - 000801, after removing leading zeros - 801.
 - **0x** - a mandatory prefix (technically it says that the number 801 is hexadecimal and not decimal).
 
-Alternatively you can specify the FormID in a decimal form, without the **0x** prefix. To convert FormIDs to decimal form you can use an online converter (hexadecimal number to decimal), which there are plenty of. For example the example above in decimal form will look like:
+Alternatively you can specify the FormID in a decimal form, without the **0x** prefix. To convert FormIDs to decimal form you can use an online converter (hexadecimal number to decimal), which there are plenty of. This is how the example above looks like in a decimal form:
 ```
 "2049|Dawnguard.esm"
 ```
