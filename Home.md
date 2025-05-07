@@ -55,10 +55,12 @@ Addons can also have other files, depending on what the addon does: an **.esp** 
 
 ## Addon examples
 
-At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
-- Addons that are always installed, such as addons for popular spell packs.
-- Addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they will be in the **addons** folder.
-- Addons created by the community.
+There are:
+- Official addons that are always installed and work when you have certain mods: nordic weapons from CC Fishing and addons for some mods.
+- Official addons available in the installer: Orc Strongholds and addons for some mods.
+- Addons made by the community. 
+
+The mods that official addons are avaiable for and most of the addons made by the community are listed at the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article.
 
 ## Steps to create an addon
 
