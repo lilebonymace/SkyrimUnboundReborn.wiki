@@ -71,7 +71,7 @@ Addons can also have (depending on what the addon does):
 
 ## Steps to create an addon
 
-1. Read this wiki page to the end (this is not the end).
+1. Read this wiki page to the end.
 
 2. Create an empty .json for your addon in **Data\SKSE\Plugins\SkyrimUnbound\Addons** (or start with the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
 ```json
