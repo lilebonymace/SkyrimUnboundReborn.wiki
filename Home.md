@@ -128,7 +128,7 @@ All of them are optional (only add the ones you need). The order of these blocks
 
 }
 ```
-3. Add the blocks from the list above for the types of options that you want to add, according to the correposing wiki pages. If necessary, create other files, such as an .esp or Papyrus scripts.
+3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. If necessary, create other files, such as an .esp or Papyrus scripts.
 4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
 5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
 
