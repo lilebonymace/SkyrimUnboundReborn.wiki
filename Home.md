@@ -2,7 +2,7 @@ This wiki contains documentation for the extension framework of **Skyrim Unbound
 - SE https://www.nexusmods.com/skyrimspecialedition/mods/27962
 - LE https://www.nexusmods.com/skyrim/mods/98850
 
-# Introduction
+# About addons
 
 Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options and add more locations, armors, weapons, items and spells. The extension framework allows to do that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
 
