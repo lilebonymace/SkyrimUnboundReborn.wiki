@@ -176,8 +176,7 @@ A template for the top-level structure (remove blocks that you don't need):
 
 1. Read this wiki page.
 
-2. Create an empty .json for your addon (or use the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
-
+2. Create an empty .json for your addon (or start with the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
 ```json
 {
 
