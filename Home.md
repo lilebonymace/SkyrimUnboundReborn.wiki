@@ -107,16 +107,16 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 JSONs can contain the following top-level blocks (objects and arrays of objects):
 
 - [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) - Required and incompatible plugins for this JSON
-- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - New location types to add
-- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds) - New holds to add
-- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) - New locations to add
-- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors) - New armors to add
-- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets) - New weapon sets to add
-- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes) - New weapon types to add
-- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons) - New weapons to add (except staffs)
-- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - New spells to add and existing spells to remove
-- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - New staffs to add and existing staffs to remove
-- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - New items to add
+- [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) - Allows to add new location types
+- [holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/holds) - Allows to add new holds
+- [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) - Allows to add new locations
+- [armors](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors) - Allows to add new armors
+- [weaponSets](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets) - Allows to add new weapon sets
+- [weaponTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes) - Allows to add new weapon types
+- [weapons](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weapons) - Allows to add new weapons (except staffs)
+- [spells](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/spells) - Allows to add new spells and remove existing spells
+- [staffs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/staffs) - Allows to add new staffs and remove existing staffs
+- [items](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/items) - Allows to add new items
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
