@@ -2,14 +2,13 @@ This wiki contains documentation for the extension framework of **Skyrim Unbound
 - SE https://www.nexusmods.com/skyrimspecialedition/mods/27962
 - LE https://www.nexusmods.com/skyrim/mods/98850
 
-# About addons
-
-Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options and add more locations, armors, weapons, items and spells. The extension framework allows to do that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
-
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
 
-## What addons can do
-Addons can add more starting options:
+# About addons
+
+Skyrim Unbound Reborn provides an extension framework that allows users to create addons that extend the available starting options.
+
+Addons can add new:
 - **Locations** - to existing or new location types and holds. Optionally, SUR can run your Papyrus script when teleporting the player to your location, which allows you to do anything you want in addition to teleporting the player: add items, enable/disable objects, complete/advance/start quests, add the player to a faction, etc.
 - **Armors**
 - **Weapons** - to existing or new weapon types and weapon sets
@@ -18,23 +17,14 @@ Addons can add more starting options:
 
 Addons can also remove existing spells and staffs.
 
-## Requirements for addons
-- **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons to work.
+The extension framework allows to do all of that relatively easy and without editing any SUR scripts or records, which allows addons not to conflict with each other.
 
-## How to install addons
+## How to use and install addons
+- **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for addons to work.
 - A correctly packed addon is installed like a regular mod. Install the addon archive via your mod manager, start a new game - and the SUR MCM will have all the options from your addon.  
 - SUR only reads addons once, when you start a new game from the main menu. Therefore, if you added, removed, updated or edited an addon, you need to start a new game to see the changes.
 
 # How to create an addon
-
-## Addon structure
-An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
-
-Addons can also have (depending on what the addon does):
-- an **.esp** plugin. The naming scheme for official addons is **Skyrim Unbound Addon - \<Addon Name\>.esp**, but the name of the .esp doesn't really matter.
-- Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
-- **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
-- any other types of files that you may need (rarely)
 
 ## Required tools and skills
 
@@ -44,7 +34,7 @@ In most cases creating an addon requires using [xEdit](https://www.nexusmods.com
 
 ### JSONs
 
-JSON files can be created or edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** would be better. If you don't know what JSON is, it's basically a special format of a text file, for example:
+You'll have to work with .json files. JSON files can be created or edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** is preferred. If you don't know what JSON is, it's basically a special format of a text file, for example:
 
 ```json
 {
@@ -68,7 +58,16 @@ JSON files can be created or edited in any text editor, even the Windows Notepad
     ]
 }
 ```
-Everything in commas here is specific to SUR addons and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
+Everything in commas here is specific to SUR addons and is described in this wiki. The rules of how all JSON files are structured are called **JSON syntax**. I recommend you get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
+
+## Addon structure
+An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
+
+Addons can also have (depending on what the addon does):
+- an **.esp** plugin. The naming scheme for official addons is **Skyrim Unbound Addon - \<Addon Name\>.esp**, but the name of the .esp doesn't really matter.
+- Papyrus scripts (**.pex** - the actual script, **.psc** - script source)
+- **.txt** translation files in **Data\interface\translations** named in the **\<.esp plugin name\>_\<language\>.txt** format that allow easier translation of the names and descriptions of the added options to other languages
+- any other types of files that you may need (rarely)
 
 ## Steps to create an addon
 
