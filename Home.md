@@ -100,8 +100,6 @@ Your addon must have a **.json** file (or multiple files, if you want) in **Data
 - Property **__comment** is reserved for comments in JSONs, if you want to add any.
 - String values such as option names and descriptions allow both regular strings (e.g. "Musical Instrument") and SkyUI translation strings (e.g. "$SU_MusicalInstrument", strings that get replaced with regular strings specified in **Data\interface\translations\\<.esp plugin name\>_\<language\>.txt** files that you can create if your addon has an .esp). The latter are better since it simplifies translations of your addon to other languages.
 
-## Referencing forms (records) in JSON
-
 Game forms (records) are referenced in JSONs using a string in a special format. For example:
 ```
 "0x801|Dawnguard.esm"
