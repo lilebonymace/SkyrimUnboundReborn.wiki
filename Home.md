@@ -120,20 +120,9 @@ JSONs can contain the following top-level blocks (objects and arrays of objects)
 
 All of them are optional (only add the ones you need). The order of these blocks and elements inside them doesn't matter, SUR reads them in a predefined order.
 
-## How to create an addon
-1. Read this wiki page.
-2. Create an empty .json for your addon:
-```json
-{
+## Template
 
-}
-```
-3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. If necessary, create other files, such as an .esp or Papyrus scripts.
-4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
-
-You can also start with this template (remove everything you don't need):
-
+A template for the top-level structure (remove blocks that you don't need):
 ```json
 {
     "requirements" : 
@@ -182,3 +171,16 @@ You can also start with this template (remove everything you don't need):
     ]
 }
 ```
+
+## How to create an addon
+1. Read this wiki page.
+2. Create an empty .json for your addon:
+```json
+{
+
+}
+```
+Or use the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template).
+3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. If necessary, create other files, such as an .esp or Papyrus scripts.
+4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
