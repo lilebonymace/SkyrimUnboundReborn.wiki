@@ -46,7 +46,7 @@ You'll also have to work with .json files. JSON files can be created or edited i
     ]
 }
 ```
-Everything in commas here is specific to SUR addons and is described in this wiki. I recommend you get a basic understanding of JSON syntax (google it, it won't take a lot of time), which is the rules how all JSON files (not only SUR ones) are structured. Though, just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
+Everything in commas here is specific to SUR addons and is described in this wiki. I recommend you get a basic understanding of JSON syntax (google it, it won't take a lot of time), which is the rules how all JSON files (not only SUR ones) are structured. Though, just looking at some examples may be enough, since it's very simple. SUR will also let you know if your JSON has invalid syntax.
 
 ## Addon structure
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
