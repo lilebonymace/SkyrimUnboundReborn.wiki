@@ -15,6 +15,7 @@ Addons can add more starting options:
 - **Weapons** - to existing or new weapon types and weapon sets
 - **Spells**
 - **Items**
+
 Addons can also remove existing spells and staffs.
 
 ## Requirements for addons
