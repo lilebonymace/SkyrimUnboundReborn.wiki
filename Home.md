@@ -36,10 +36,10 @@ Addons can also have (depending on what the addon does):
 
 ## Examples
 
-At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons:
-- SUR comes with some addons that are always installed. You can find them in **Data\SKSE\Plugins\SkyrimUnbound\Addons**.
-- SUR has some addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they are in the **addons** folder.
-- There are also some third-party addons.
+At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
+- Addons that are always installed, like addons for popular spell packs.
+- Addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they will be in the **addons** folder.
+- Addons made by the community.
 
 ## Tools and skills required to create an addon
 
