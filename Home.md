@@ -176,14 +176,13 @@ A template for the top-level structure (remove blocks that you don't need):
 
 1. Read this wiki page.
 
-2. Create an empty .json for your addon:
+2. Create an empty .json for your addon (or use the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
 
 ```json
 {
 
 }
 ```
-Or use the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template).
 
 3. Add [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) for the types of options that you want to add, according to the correposing wiki pages. If necessary, create other files, such as an .esp or Papyrus scripts.
 
