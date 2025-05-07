@@ -172,7 +172,7 @@ A template for the top-level structure (remove blocks that you don't need):
 }
 ```
 
-## How to create an addon
+# How to create an addon
 
 1. Read this wiki page.
 
