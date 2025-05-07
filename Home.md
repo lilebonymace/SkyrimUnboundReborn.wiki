@@ -30,7 +30,7 @@ The extension framework allows to do all of that relatively easy and without edi
 
 In most cases creating an addon requires using **xEdit** ([LE](https://www.nexusmods.com/skyrim/mods/25859) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/164)﻿) or **Creation Kit** (xEdit is enough for most things) and some basic mod editing/creation skills.
 
-You'll have to work with .json files. JSON files can be created or edited in any text editor, even the Windows Notepad, though a code editor like **VS Code**, **Sublime Text** or **Notepad++** is preferred. If you don't know what JSON is, it's basically a special format of a text file, for example:
+You'll also have to work with .json files. JSON files can be created or edited in any text editor, even the Windows Notepad, but a code editor like **VS Code**, **Sublime Text** or **Notepad++** is preferred. If you don't know what JSON is, it's basically a special format of a text file, for example:
 
 ```json
 {
@@ -54,7 +54,7 @@ You'll have to work with .json files. JSON files can be created or edited in any
     ]
 }
 ```
-Everything in commas here is specific to SUR addons and is described in this wiki. The rules of how all JSON files are structured are called **JSON syntax**. I recommend you get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
+Everything in commas here is specific to SUR addons and is described in this wiki. I recommend you get a basic understanding of JSON syntax (google it), which is the rules how all JSON files (not only SUR ones) are structured, though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
 
 ## Addon structure
 An addon made using the SUR extension framework always has a **.json** file (or multiple files) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It defines all the new options that the addon adds, it's the main file of the addon and it can be the only file.
