@@ -36,12 +36,6 @@ You'll also have to work with .json files. JSON files can be created or edited i
     {
         "required" : [ "ccBGSSSE001-Fish.esm" ]
     },
-    "items" :
-    [
-        {
-            "fItem" : "0x84F|ccBGSSSE001-Fish.esm"
-        }
-    ],
     "armors" :
     [
         {
