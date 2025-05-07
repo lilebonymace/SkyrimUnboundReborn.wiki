@@ -75,6 +75,25 @@ JSON files can be created or edited in any text editor, even the Windows Notepad
 ```
 Everything in commas here is specific to SUR addons and is described in this wiki. The rules of how all JSON files are structed are called **JSON syntax**. It's recommended to get a basic understanding of JSON syntax (google it), though just looking at some examples may be enough since it's very simple, and SUR will let you know if your JSON has invalid syntax.
 
+# How to create an addon
+
+1. Read this wiki page to the end (this is not the end).
+
+2. Create an empty .json for your addon in **Data\SKSE\Plugins\SkyrimUnbound\Addons** (or start with the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
+```json
+{
+
+}
+```
+
+3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) to your JSON and fill them according to their wiki pages.\
+For example, if you're going to add a new location, you'll need a [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need a [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block as well.\
+If necessary, create other files, such as an .esp or Papyrus scripts.
+
+4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
+
+5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
+
 # Addon JSONs
 
 Your addon must have a **.json** file (or multiple files, if you want) in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It's the main file of the addon that defines all the new options that your addon adds.
@@ -170,22 +189,3 @@ A template for the top-level structure (remove blocks that you don't need):
     ]
 }
 ```
-
-# How to create an addon
-
-1. Read this wiki page.
-
-2. Create an empty .json for your addon in **Data\SKSE\Plugins\SkyrimUnbound\Addons** (or start with the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
-```json
-{
-
-}
-```
-
-3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) to your JSON and fill them according to their wiki pages.\
-For example, if you're going to add a new location, you'll need a [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need a [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block as well.\
-If necessary, create other files, such as an .esp or Papyrus scripts.
-
-4. **(Not required but recommended)** Add a [requirements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/requirements) block if it's applicable.
-
-5. **(Not required but recommended)** If you publish your addon, please include the required folders into your archive, so that users can install your mod via a mod manager without putting the .json into the correct folder manually.
