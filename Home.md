@@ -58,7 +58,7 @@ Addons can also have other files, depending on what the addon does: an **.esp** 
 At the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article there's a list with most of the existing SUR addons, including:
 - Addons that are always installed, such as addons for popular spell packs.
 - Addons available in the installer. If you want to see their files separately, you can extract the SUR archive - they will be in the **addons** folder.
-- Addons made by the community.
+- Addons created by the community.
 
 ## Steps to create an addon
 
