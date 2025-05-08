@@ -40,7 +40,7 @@ You'll also have to work with .json files. JSON files can be created or edited i
     [
         {
             "fArmorSet" : "0xB76|ccBGSSSE001-Fish.esm",
-            "sName" : "$SU_FishingClothes",
+            "sName" : "Fishing Clothes",
             "sType" : "Clothes"
         }
     ]
