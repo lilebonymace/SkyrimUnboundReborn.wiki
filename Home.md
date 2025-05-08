@@ -50,7 +50,7 @@ Everything in commas here is specific to SUR addons and is described in this wik
 
 ## Addon structure
 
-An addon made using the SUR extension framework always has a **.json** file in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It the main file of the addon that defines all the new options that the addon adds, and it can be the only file.\
+An addon made using the SUR extension framework always has a **.json** file in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It the main file of the addon that defines all the new options that the addon adds, and it can be the only file. See [Addon JSONs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#addon-jsons) for more details.\
 Addons can also have other files, depending on what the addon does: an **.esp** plugin, Papyrus scripts (**.pex**), **.txt** translation files and any other files you want. For most addons you only need a JSON and a small .esp.
 
 ## Addon examples
