@@ -120,7 +120,7 @@ The following factions are already included in these formlists and therefore wor
         "fAdditionalFriendFactions" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
         "fAdditionalFriendFactionsInteriorOnly" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
         "conditions" : {
-            "never" : 0-1,
+            "never" : 1,
             "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "hasSpells": 0-1,
