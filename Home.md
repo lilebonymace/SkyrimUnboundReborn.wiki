@@ -60,7 +60,7 @@ There are:
 - Official addons available in the installer: Orc Strongholds and addons for some mods.
 - Addons made by the community. 
 
-The mods that official addons are avaiable for and most of the addons made by the community are listed at the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article.
+The mods that official addons are avaiable for and most of the community addons are listed at the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article.
 
 ## Steps to create an addon
 
