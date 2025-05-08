@@ -155,12 +155,12 @@ If you need to check if the player started as a **Local Inhabitant** in a specif
 
 Example for dialogues that must be disabled if the player is a local inhabitant in a specific settlement:
 ```
-Any.GetGlobalValue(PlayerIsLocalInhabitantOfSettlement) = 0 OR
+Subject.GetGlobalValue(PlayerIsLocalInhabitantOfSettlement) = 0 OR
 StartingLocationMarker.GetInCurrentLoc(the settlement location) = 0
 ```
 
 Example for dialogues that must be enabled only if the player is a local inhabitant in a specific settlement:
 ```
-Any.GetGlobalValue(PlayerIsLocalInhabitantOfSettlement) = 1 AND
+Subject.GetGlobalValue(PlayerIsLocalInhabitantOfSettlement) = 1 AND
 StartingLocationMarker.GetInCurrentLoc(the settlement location) = 1
 ```
