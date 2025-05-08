@@ -75,7 +75,7 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "sAutoLocalInhabitant" : "Region/Settlement",
         "iAutoBounty" : [ 250, 2500, 1-100 ],
         "conditions" : {
-            "never" : 0-1,
+            "never" : 1,
             "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "hasSpells": 0-1,
