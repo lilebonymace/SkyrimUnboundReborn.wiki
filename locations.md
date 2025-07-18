@@ -130,7 +130,7 @@ The following factions are already included in these formlists and therefore wor
             "isInRags" : 0-1,
             "isVampire" : 0-1,
             "isWerewolf" : 0-1,
-            "wealthIsOrHigherThan" : 1-4,
+            "wealthIsOrLowerThan" : 1-4,
             "wealthIsOrHigherThan" : 1-4
         },
         "sFlags" : [ "DisableNearbyPredators", "AlwaysGiveLightIfRandom" ]
