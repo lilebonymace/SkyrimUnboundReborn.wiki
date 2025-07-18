@@ -5,7 +5,7 @@ New location types. One element of this array is one location type (like **City*
 ## Properties
 
 ### fLocationTypeList : form (required)
-You need to create a FormList record for your location type and specify it here. You can either pre-fill this formlist with all locations that belong to this type or keep the formlist empty and make SUR fill it by setting this formlist in **fLocationTypeList** for each location that belongs to this type (not needed if you fill the formlist yourself).
+You need to create a FormList record for your location type and specify it here. You can either pre-fill this formlist with all locations (those records that you specify in **fLocation** in the [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) array) that belong to this type or keep the formlist empty and make SUR fill it by setting this formlist in **fLocationTypeList** for each location that belongs to this type (not needed if you fill the formlist yourself).
 
 ### sName : string (required)
 The name of this location type.
