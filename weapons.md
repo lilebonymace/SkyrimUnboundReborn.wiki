@@ -11,13 +11,13 @@ The weapon (a **Weapon**, **Ammo** or **LeveledItem** (leveled list) record).
 If your weapon belongs to one of the default weapon types, this must be the name of that type. **Crossbows** and **Bolts** are default types too, they're just hidden if no addons add anything to them. Valid values: **"Dagger"**, **"Sword"**, **"Axe"**, **"Mace"**, **"Scimitar"**, **"Greatsword"**, **"Battleaxe"**, **"Warhammer"**, **"Bow"**, **"Crossbow"**, **"Arrow"**, **"Bolt"**.
 
 ### fWeaponTypeList : form (optional)
-If your weapon belongs to an addon-added weapon type, this is its formlist record (the one specified in **fWeaponTypeList** for that weapon type). This can be used to add weapons to weapon types added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
+If your weapon belongs to an addon-added weapon type, this is the **FormList** of that weapon type (the record specified in **fWeaponTypeList** for that [weapon type](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponTypes)). This can be used to add weapons to weapon types added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
 
 ### sWeaponSet : string (optional)
 If your weapon belongs to one of the default weapon sets, this must be the name of that weapon set. Valid values: **"Iron"**, **"Steel"**, **"Imperial"**, **"Orcish"**, **"Elven"**, **"Ancient Nord"**.
 
 ### fWeaponSet : form (optional)
-If your weapon belongs to an addon-added weapon set, this is its the formlist record (the one specified in **fWeaponSet** for that weapon set). This can be used to add weapons to weapon sets added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
+If your weapon belongs to an addon-added weapon set, this is the **FormList** of that weapon set (the record specified in **fWeaponSet** for that [weapon set](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets)). This can be used to add weapons to weapon sets added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
 
 ## Template
 
