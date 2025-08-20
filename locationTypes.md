@@ -29,7 +29,7 @@ Enables the **Auto Bounty** feature for this location type. Contains 3 elements:
 ```
 
 ### conditions : object (optional)
-Adds conditions that restrict when this location type is included into the randomization. All conditions have logical **AND** between them. All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, it ignores all conditions.
+Adds conditions that restrict when this location type is included into the randomization. All conditions have logical **AND** between them. All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, it ignores all conditions. Make sure that conditions don't contradict each other.
 
 Conditions:
 - **never : 1.** Never true.
