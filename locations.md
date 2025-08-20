@@ -47,7 +47,7 @@ Only for location types **"Bandit Camp"**, **"Warlock Lair"** and **"Vampire Lai
 Same as **fAdditionalFriendFactions**, but NPCs in these factions will only be made friends if they're in an interior cell (useful for tamed animals).
 
 ### conditions : object (optional)
-Adds conditions that restrict when this location is included into the randomization. All conditions have logical **AND** between them. All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, it ignores all conditions.
+Adds conditions that restrict when this location is included into the randomization. All conditions have logical **AND** between them. All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, it ignores all conditions. Make sure that conditions don't contradict each other.
 
 Conditions:
 - **never : 1.** Never true.
