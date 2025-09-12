@@ -29,13 +29,13 @@ If you need to run a custom script when teleporting the player to this location,
 A custom string parameter passed as **locationParam** to your location script. See [Locations with Scripts](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ### sAutoLocalInhabitant : string (optional)
-Sets how **Local Inhabitant = Auto** works for this location. Valid values: **"Region"**, **"Settlement"**. If not set, the location type value will be used (for vanilla location types: **Player Home**, **Homeless Shelter**, **Faction Headquarters** = **"Settlement"**; **Bandit Camp**, **Warlock Lair**, **Vampire Lair** = **"Region"**, others = **"Disabled"**). This property can also be set for a location type, the location value overrides the location type value. Also check [Local Inhabitant for mod-added settlements](#local-inhabitant-for-mod-added-settlements)
+Sets how **Local Inhabitant = Auto** works for this location. Valid values: **"Disabled"**, **"Region"**, **"Settlement"**. If not set, the location type value will be used (for vanilla location types: **Player Home**, **Homeless Shelter**, **Faction Headquarters** = **"Settlement"**; **Bandit Camp**, **Warlock Lair**, **Vampire Lair** = **"Region"**, others = **"Disabled"**). This property can also be set for a location type, the location value overrides the location type value. Also check [Local Inhabitant for mod-added settlements](#local-inhabitant-for-mod-added-settlements)
 
 ### sForceLocation : string (optional)
 When **Local Inhabitant** is enabled, to identify which settlement your location belongs to, SUR checks the **Location** record set in the properties of the cell (or the worldspace, if the cell doesn't have any location set) where your marker is placed. However, if you place a marker in a poorly-made mod-added interior that doesn't have a **Location** assigned or at the edge of a settlement, it's possible that your marker won't technically be in this settlement location. In this case, if you want the **Local Inhabitant** option to work with your location, you need to set **sForceLocation**. Valid values: **"Dawnstar"**, **"Falkreath"**, **"Markarth"**, **"Morthal"**, **"Riften"**, **"Solitude"**, **"Whiterun"**, **"Windhelm"**, **"Winterhold"**, **"Raven Rock"**, **"Dragon Bridge"**, **"Ivarstead"**, **"Karthwasten"**, **"Riverwood"**, **"Rorikstead"**, **"Shor's Stone"**.
 
 ### iAutoBounty : integer[] (optional)
-Enables the **Auto Bounty** feature for this location type. Contains 3 elements: the minimum bounty, the maximum bounty and the bounty chance in %. You can set -1 as the minimum and/or maximum bounty to use the default bounty (the one used for bandit camps). Overrides the same setting set on the location type. Example: 60% chance of bounty between 250 and 2500 septims:
+Enables the **Auto Bounty** feature for this location type. Contains 3 elements: the minimum bounty, the maximum bounty and the bounty chance in % (0-100). You can set -1 in any of the three elements to use the default value (the one used for bandit camps) for that element. Overrides the same setting set on the location type. Example: 60% chance of bounty between 250 and 2500 septims:
 ```json
 "iAutoBounty" : [ 250, 2500, 60 ]
 ```
@@ -133,7 +133,7 @@ The following factions are already included in these formlists and therefore wor
         "sParam" : "CustomParameter",
         "sAutoLocalInhabitant" : "Region/Settlement",
         "sForceLocation" : "Dawnstar/Falkreath/Markarth/Morthal/Riften/Solitude/Whiterun/Windhelm/Winterhold/Raven Rock/Dragon Bridge/Ivarstead/Karthwasten/Riverwood/Rorikstead/Shor's Stone",
-        "iAutoBounty" : [ 250, 2500, 1-100 ],
+        "iAutoBounty" : [ 250, 2500, 0-100 ],
         "fAdditionalFriendFactions" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
         "fAdditionalFriendFactionsInteriorOnly" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
         "conditions" : {
