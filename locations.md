@@ -131,7 +131,7 @@ The following factions are already included in these formlists and therefore wor
         "fHoldList" : "0x0|Plugin Name.esp",
         "fQuest" : "0x0|Plugin Name.esp",
         "sParam" : "CustomParameter",
-        "sAutoLocalInhabitant" : "Region/Settlement",
+        "sAutoLocalInhabitant" : "Disabled/Region/Settlement",
         "sForceLocation" : "Dawnstar/Falkreath/Markarth/Morthal/Riften/Solitude/Whiterun/Windhelm/Winterhold/Raven Rock/Dragon Bridge/Ivarstead/Karthwasten/Riverwood/Rorikstead/Shor's Stone",
         "iAutoBounty" : [ 250, 2500, 0-100 ],
         "fAdditionalFriendFactions" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
