@@ -26,11 +26,13 @@ Allows to specify a weapon set that will be always given with this armor set if 
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"AddToRandom"** - Includes this armor set into the randomization (new armors are not included into the randomization without this flag).
-- **"EntryLevelArmor"** - Includes this armor set into the randomization if **Only Entry-Level Armors** is enabled in the MCM. Does nothing for clothes, since SUR considers any clothes entry-level armor. Needed even without **AddToRandom**, because **Only-Entry Level Armors** is also applied to the armors specified in the "armorIs" condition on the location. The default armors considered entry-level are: Hide, Fur, Iron, Stormcloak, Imperial, Imperial Light.
-- **"NoRandomHood"** - Prevents getting a college hood with this armor set when headgear is randomized, or getting this armor set when headgear is set to **Hood**.
-- **"NoRandomShield"** - Prevents getting a shield with this armor set when all weapons or one-handed combination are randomized, or getting this armor set randomly when one-handed combination is set to **Shield**. Not needed for clothes, since shields are not randomly given with clothes.
-- **"MageOutfit"** - Sets this armor set as only suitable for mages. Prevents getting 0 spells with this armor set if spells are randomized, or prevents getting this armor set randomly if the player disabled spells. This affects randomization.
+- **"EntryLevelArmor"** - Includes this armor set into the randomization if **Only Entry-Level Armors** is enabled in the MCM. Does nothing for clothes, since SUR considers any clothes entry-level armor. Needed even without **AddToRandom**, because **Only-Entry Level Armors** is also applied to the armors specified in the **armorIs** condition on the location. The default armors considered entry-level are: Hide, Fur, Iron, Stormcloak, Imperial, Imperial Light.
+- **"MageOutfit"** - Sets this armor set as only suitable for mages. Prevents getting 0 spells with this armor set if spells are randomized, or getting this armor set randomly if the player disabled spells. This affects randomization.
 - **"VampireOutfit"** - Sets this armor set as only suitable for vampires. Prevents getting this armor set randomly if the player is vampire.
+- **"NoRandomHood"** - Prevents getting a college hood with this armor set when headgear is randomized, or getting this armor set when headgear is set to **Hood**.
+- **"NoRandomShield"** - Prevents getting a shield with this armor set when weapons are randomized, or getting this armor set randomly when one-handed combination is set to **Shield**. Not needed for clothes, since shields are not randomly given with clothes.
+- **"NoRandomDagger"** - Prevents getting only a dagger with no other weapons with this random set when weapons are randomized, or getting this armor set randomly if the player has selected to only have a dagger with no other weapons.
+- **"Scimitar"** - Prevents getting a 2H weapon or a 1H weapon other than scimitar or dagger with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to have those weapons. 
 
 ## Template
 
