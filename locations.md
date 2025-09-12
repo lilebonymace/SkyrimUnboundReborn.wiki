@@ -56,12 +56,14 @@ Conditions:
 - **hasSpells : 0/1.** Checks if the player has at least one spell.
 - **hasWeapon : 0/1.** Checks if the player has at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
 - **hasWeaponOrSpells : 0/1.**
-- **isInArmor : 0/1.** 0 = true if the player is in clothes. 1 = true if the player is in light or heavy armor.
+- **armorTypeIs : string[].** Checks if the player armor type is one of these. Valid values: "Clothes", "Light", "Heavy".
+- **headgearIs : string[].** Checks if the player **Headgear** is one of these. Valid values: "Nothing", "Default", "Hood".
 - **isInRags : 0/1.** Check is the player is in the **Rags** armor set.
 - **isVampire : 0/1.**
 - **isWerewolf : 0/1.**
 - **wealthMin : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
 - **wealthMax : 1-4.**
+- **hasBounty : 0/1.**
 
 An example for a location that is by some reason only fits noble breton or high elf spell warriors (but actually only use conditions when they are really needed):
 ```json
