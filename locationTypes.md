@@ -20,10 +20,10 @@ If you need to run a custom script when teleporting the player to locations of t
 A custom string parameter passed as **locationTypeParam** to your location script. See [Locations with Scripts](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ### sAutoLocalInhabitant : string (optional)
-Sets how **Local Inhabitant = Auto** works for locations of this type. Valid values: **"Region"**, **"Settlement"**. If not set, it's **"Disabled"**. This property can also be set for a specific location, the location value overrides the location type value. Also check [Local Inhabitant for mod-added settlements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations#local-inhabitant-for-mod-added-settlements).
+Sets how **Local Inhabitant = Auto** works for locations of this type. Valid values: **"Disabled"**, **"Region"**, **"Settlement"**. If not set, it's **"Disabled"**. This property can also be set for a specific location, the location value overrides the location type value. Also check [Local Inhabitant for mod-added settlements](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations#local-inhabitant-for-mod-added-settlements).
 
 ### iAutoBounty : integer[] (optional)
-Enables the **Auto Bounty** feature for this location type. Contains 3 elements: the minimum bounty, the maximum bounty and the bounty chance in %. You can set -1 as the minimum and/or maximum bounty to use the default bounty (the one used for bandit camps). Example: 60% chance of a bounty between 250 and 2500 septims:
+Enables the **Auto Bounty** feature for this location type. Contains 3 elements: the minimum bounty, the maximum bounty and the bounty chance in % (0-100). You can set -1 in any of the three elements to use the default value (the one used for bandit camps) for that element. Example: 60% chance of a bounty between 250 and 2500 septims:
 ```json
 "iAutoBounty" : [ 250, 2500, 60 ]
 ```
@@ -90,7 +90,7 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "fQuest" : "0x0|Plugin Name.esp",
         "sParam" : "CustomParameter",
         "sAutoLocalInhabitant" : "Region/Settlement",
-        "iAutoBounty" : [ 250, 2500, 1-100 ],
+        "iAutoBounty" : [ 250, 2500, 0-100 ],
         "conditions" : {
             "never" : 1,
             "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
