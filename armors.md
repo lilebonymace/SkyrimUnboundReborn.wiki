@@ -24,7 +24,7 @@ The armor type of this armor. Valid values: **"Clothes"**, **"Light"**, **"Heavy
 Allows to specify a weapon set that will be always given with this armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set. Does the same as **fAutoWeaponSetOn** for weapon sets, no need to use both.
 
 ### fAddToLists : form[] (optional)
-Allows to add this armor set to the specified formlists.
+Allows to add this armor set to the specified FormLists.
 
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
@@ -47,7 +47,8 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "sName" : "Armor Set Name",
         "sType" : "Clothes/Light/Heavy",
         "fAutoWeaponSet" : "0x0|Plugin Name.esp",
-        "sFlags" : [ "AddToRandom", "EntryLevelArmor", "NoRandomHood", "NoRandomShield", "MageOutfit", "VampireOutfit" ]
+        "fAddToLists" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+        "sFlags" : [ "AddToRandom", "EntryLevelArmor", "MageOutfit", "VampireOutfit", "NoRandomHood", "NoRandomShield", "NoRandomDagger", "Scimitar" ]
     }
 ]
 ```
