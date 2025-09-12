@@ -47,7 +47,9 @@ Only for location types **"Bandit Camp"**, **"Warlock Lair"** and **"Vampire Lai
 Same as **fAdditionalFriendFactions**, but NPCs in these factions will only be made friends if they're in an interior cell (useful for tamed animals).
 
 ### conditions : object (optional)
-Adds conditions that restrict when this location is included into the randomization. All conditions have logical **AND** between them. All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, it ignores all conditions. Make sure that conditions don't contradict each other.
+Conditions that restrict what starting options the player can get randomly if this location is selected by the player or randomly, and when this location is included into the randomization if the location is randomized. Conditions work in both directions. For example, **hasSpells : 1** prevents getting this location randomly if the location is randomized and the player selected to have 0 spells. Or if the player left the number of spells random and this location was selected by the player or randomly, then the player won't get 0 spells.
+All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.
+Conditions can be added to locations and location types. Conditions on the same level are combined via logical **AND**. Conditions on the location override the same conditions on its location type. The conditions on different levels that are not the same are combined via logical **AND**. You can also reset the condition on the location type by adding the same condition on the location with value -1 (for single number conditions) or [] (an empty array - for array conditions).
 
 Conditions:
 - **never : 1.** Never true.
