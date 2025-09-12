@@ -51,18 +51,19 @@ Adds conditions that restrict when this location is included into the randomizat
 
 Conditions:
 - **never : 1.** Never true.
-- **raceIs : string[].** Checks if the player race is one of these. Valid values: **"Argonian"**, **"Breton"**, **"Dark Elf"**, **"Imperial"**, **"High Elf"**, **"Khajiit"**, **"Nord"**, **"Orc"**, **"Redguard"**, **"Wood Elf"**.
-- **raceIsNot : string[].** Checks if the player race is not one of these.
-- **hasSpells : 0/1.** Checks if the player has at least one spell.
-- **hasWeapon : 0/1.** Checks if the player has at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
-- **hasWeaponOrSpells : 0/1.**
-- **armorTypeIs : string[].** Checks if the player armor type is one of these. Valid values: "Clothes", "Light", "Heavy".
-- **headgearIs : string[].** Checks if the player **Headgear** is one of these. Valid values: "Nothing", "Default", "Hood".
-- **isInRags : 0/1.** Check is the player is in the **Rags** armor set.
-- **armorIs : form[].**
-- **armorIs : form[].**
+- **raceIs : string[].** Checks if the player race is one of these. Valid values: **"Argonian"**, **"Breton"**, **"Dark Elf"**, **"Imperial"**, **"High Elf"**, **"Khajiit"**, **"Nord"**, **"Orc"**, **"Redguard"**, **"Wood Elf"**. **raceIs** on a location overrides **raceIsNot** on the location type.
+- **raceIsNot : string[].** Checks if the player race is not one of these. **raceIsNot** on a location overrides **raceIs** on the location type.
 - **isVampire : 0/1.**
 - **isWerewolf : 0/1.**
+- **armorTypeIs : string[].** Checks if the player armor type is one of these. Valid values: "Clothes", "Light", "Heavy".
+- **isInRags : 0/1.** Checks if the player is in the **Rags** armor set.
+- **armorIs : form[].** **armorIs** on a location overrides **armorIsNot** and **armorAddToRandom** on the location type.
+- **armorIsNot : form[].** **armorIsNot** on a location overrides **armorIs** on the location type.
+- **armorAddToRandom : form[].** **armorIsNot** on a location overrides **armorIs** on the location type.
+- **headgearIs : string[].** Checks if the player **Headgear** is one of these. Valid values: "Nothing", "Default", "Hood".
+- **hasWeapon : 0/1.** Checks if the player has at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
+- **hasSpells : 0/1.** Checks if the player has at least one spell.
+- **hasWeaponOrSpells : 0/1.**
 - **wealthMin : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
 - **wealthMax : 1-4.**
 - **hasBounty : 0/1.**
@@ -71,9 +72,9 @@ An example for a location that is by some reason only fits noble breton or high 
 ```json
 "conditions" : {
     "raceIs" : [ "Breton", "High Elf" ],
-    "hasSpells": 1,
+    "armorTypeIs" : [ "Light", "Heavy" ],
     "hasWeapon" : 1,
-    "isInArmor" : 1,
+    "hasSpells": 1,
     "wealthMin" : 3
 }
 ```
@@ -127,13 +128,17 @@ The following factions are already included in these formlists and therefore wor
             "never" : 1,
             "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
-            "hasSpells": 0-1,
-            "hasWeapon" : 0-1,
-            "hasWeaponOrSpells" : 0-1,
-            "isInArmor" : 0-1,
-            "isInRags" : 0-1,
             "isVampire" : 0-1,
             "isWerewolf" : 0-1,
+            "armorTypeIs" : [ "Clothes", "Light", "Heavy" ],
+            "isInRags" : 0-1,
+            "armorIs" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+            "armorIsNot" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+            "armorAddToRandom" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+            "headgearIs" : [ "Nothing", "Default", "Hood" ],
+            "hasWeapon" : 0-1,
+            "hasSpells": 0-1,
+            "hasWeaponOrSpells" : 0-1,
             "wealthMin" : 1-4,
             "wealthMax" : 1-4
         },
