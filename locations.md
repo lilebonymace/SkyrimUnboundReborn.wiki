@@ -59,6 +59,8 @@ Conditions:
 - **armorTypeIs : string[].** Checks if the player armor type is one of these. Valid values: "Clothes", "Light", "Heavy".
 - **headgearIs : string[].** Checks if the player **Headgear** is one of these. Valid values: "Nothing", "Default", "Hood".
 - **isInRags : 0/1.** Check is the player is in the **Rags** armor set.
+- **armorIs : form[].**
+- **armorIs : form[].**
 - **isVampire : 0/1.**
 - **isWerewolf : 0/1.**
 - **wealthMin : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
