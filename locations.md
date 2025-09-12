@@ -55,7 +55,7 @@ Conditions can be added to locations and location types. Conditions on the same 
 
 If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.  
 
-It's recommended to only use conditions to exclude combinations of options that make no sense with your location, rather than just selecting the options that you like more. This makes it consistent with the conditions on default locations, prevents your location to be excluded from the randomization when it's not necessary (remember, conditions work in both directions), and prevents the situation when SUR can't find a matching location and has to ignore all conditions.   
+It's recommended to only use conditions to exclude combinations of options that make no sense with your location, rather than just selecting the options that you like more. This makes it consistent with the conditions on default locations, prevents your location from being excluded from the randomization when it's not necessary (remember, conditions work in both directions), and prevents the situation when SUR can't find a matching location and has to ignore all conditions.   
 
 Conditions:
 - **never : 1.** Never true. Allows to exclude this location from the randomization.
@@ -65,9 +65,9 @@ Conditions:
 - **isWerewolf : 0/1.** Whether the player must not/must be a werewolf.
 - **armorTypeIs : string[].** Allowed armor types. Valid values: **"Clothes"**, **"Light"**, **"Heavy"**.
 - **isInRags : 0/1.** Whether the player must not/must be in the **Rags** armor set.
-- **armorIs : form[].** Allowed armor sets or FormLists with allowed armor sets (nested formlists are not supported). It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. It's allowed to specify here armors that are not included into the randomization by default. For example, for faction starts the armor usually shouldn't be included into the randomization, but you can specify it in **armorIs** so that it will be auto selected with your location. **armorIs** on a location overrides **armorIsNot** and **armorAddToRandom** on the location type and **armorAddToRandom** on the hold.
-- **armorIsNot : form[].** Armor sets or FormLists with armor sets that are not allowed (nested formlists are not supported). It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. **armorIsNot** on a location overrides **armorIs** on the location type. **armorIsNot** on the location has priority over **armorAddToRandom** on the location type and the hold if they contain same armor sets.
-- **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if this location is selected. It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. **armorIsNot** on a location overrides **armorIs** on the location type. **armorAddToRandom** on the location has priority over **armorIsNot** on the location type if they contain same armor sets.
+- **armorIs : form[].** Allowed armor sets or FormLists with allowed armor sets (nested formlists are not supported).**armorIs** on a location overrides **armorIsNot** and **armorAddToRandom** on the location type and **armorAddToRandom** on the hold.
+- **armorIsNot : form[].** Armor sets or FormLists with armor sets that are not allowed (nested formlists are not supported). **armorIsNot** on a location overrides **armorIs** on the location type. **armorIsNot** on the location has priority over **armorAddToRandom** on the location type and the hold if they contain same armor sets.
+- **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if this location is selected. **armorIsNot** on a location overrides **armorIs** on the location type. **armorAddToRandom** on the location has priority over **armorIsNot** on the location type if they contain same armor sets.
 - **headgearIs : string[].** Allowed values of the **Headgear** option. Valid values: **"Nothing"**, **"Default"**, **"Hood"**.
 - **hasWeapon : 0/1.** Whether the player must not/must have at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
 - **hasSpells : 0/1.** Whether the player must not/must have at least one spell.
@@ -76,7 +76,7 @@ Conditions:
 - **wealthMax : 1-4.** The maximum required wealth level. 
 - **hasBounty : 0/1.** Whether the player must not/must have a bounty on their head. Has priority over the **iAutoBounty** bounty chance.
 
-An example for a location that is by some reason only fits noble breton or high elf spell warriors (but actually only use conditions when they are really needed):
+An example for a location that is by some reason only fits noble breton or high elf spell warriors:
 ```json
 "conditions" : {
     "raceIs" : [ "Breton", "High Elf" ],
@@ -86,6 +86,11 @@ An example for a location that is by some reason only fits noble breton or high 
     "wealthMin" : 3
 }
 ```
+
+#### Notes about armorIs/armorIsNot/armorAddToRandom:
+- It's recommended to use formlists so that other people can add more armors to them, if that makes sense in your case. Also, if there are already existing formlists in SUR that you can use, use them.
+- It's allowed to specify here armors that are not included into the randomization by default. For example, faction armor usually shouldn't be included into the randomization, but you can specify it in **armorIs** so that it will be auto selected with your faction location.
+- There are armor filters such as the "Only Entry-Level Armors" option, randomization restrictions (clothes must not be given with shields, heavy armor must not be given with only a dagger as a weapon) and [armor flags](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors#sflags--string-optional) that are applied on top of these conditions. For example, if your location doesn't include any entry-level armors but the player enabled "Only Entry-Level Armors", your locations will be excluded from the randomization. Or if your locations includes both entry-level armors and non-entry-level armors, only entry level armors will be given with your location.
 
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
@@ -163,12 +168,13 @@ See the Orc Strongholds addon and the **Bruma** addon.
 
 **How to check where the player started in conditions on dialogues, etc.? How to implement conditions on dialogues, etc. when implementing Local Inhabitant for non-vanilla settlements?**
 
-There is a reference **StartingLocationMarker** placed by SUR at the position where the player starts. You can then check its location using one of the following [condition functions](https://ck.uesp.net/wiki/Condition_Functions): **GetInCurrentLoc**, **GetInCurrentLocFormList**, **GetInCell**, **GetInSameCell**, **IsInSameCurrentLocAsRef**, **GetDistance**.
-Alternatively, you can create a custom quest for your location and set a custom **Global Variable**, which you can then check via **GetGlobalValue**.
+You can create a custom quest for your location and set a custom **Global Variable**, which you can then check via [**GetGlobalValue**](https://ck.uesp.net/wiki/Condition_Functions).
+
+Alternatively, there is a reference **StartingLocationMarker** placed by SUR at the position where the player starts. You can then check its location using one of the following [condition functions](https://ck.uesp.net/wiki/Condition_Functions): **GetInCurrentLoc**, **GetInCurrentLocFormList**, **GetInCell**, **GetInSameCell**, **IsInSameCurrentLocAsRef**, **GetDistance**.
 
 To check the value of the **Local Inhabitant** option, check global variables **PlayerIsLocalInhabitantOfSettlement**/**PlayerIsLocalInhabitantOfRegion** (**"Disabled"** = 0/0, **"Region"** = 0/1, **"Settlement"** = 1/1).
 
-If you need to check if the player started as a **Local Inhabitant** in a specific settlement, you need to combine the checks for **StartingLocationMarker** and **PlayerIsLocalInhabitantOfSettlement**/**PlayerIsLocalInhabitantOfRegion**.
+If you need to check if the player started as a **Local Inhabitant** in a specific settlement, you need to combine the checks for the global value/**StartingLocationMarker** and **PlayerIsLocalInhabitantOfSettlement**/**PlayerIsLocalInhabitantOfRegion**.
 
 Example for dialogues that must be disabled if the player is a local inhabitant in a specific settlement:
 ```
