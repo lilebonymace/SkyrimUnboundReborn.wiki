@@ -119,7 +119,7 @@ The following factions are already included in these formlists and therefore wor
 
 ## Limitations
 
-Starting locations in Helgen or very nearby are probably a bad idea since v3.0.0 makes it so the MQ101 quest is only completed after the player is teleported to the starting location.
+Starting locations in Helgen or very nearby are probably a bad idea since v3.0.0 makes it so the MQ101 quest is only completed after the player is teleported to the starting location. Therefore, if you start in Helgen, you'll likely see how it's transformed.
 
 ## Template
 
