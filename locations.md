@@ -55,7 +55,7 @@ Conditions can be added to locations and location types. Conditions on the same 
 
 If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.  
 
-It's recommended to only use conditions to exclude combinations of options that make no sense with your location, rather than just selecting the options that you like more. This makes it consistent with the conditions on default locations and prevents the situation when SUR can't find a matching location and has to ignore all conditions.   
+It's recommended to only use conditions to exclude combinations of options that make no sense with your location, rather than just selecting the options that you like more. This makes it consistent with the conditions on default locations, prevents your location to be excluded from the randomization too often, and prevents the situation when SUR can't find a matching location and has to ignore all conditions.   
 
 Conditions:
 - **never : 1.** Never true. Allows to exclude this location from the randomization.
