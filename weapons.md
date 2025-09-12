@@ -33,7 +33,8 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "sType" : "Dagger/Sword/Axe/Mace/Scimitar/Greatsword/Battleaxe/Warhammer/Bow/Crossbow/Arrow/Bolt",
         "fWeaponTypeList" : "0x0|Plugin Name.esp",
         "sWeaponSet" : "Iron/Steel/Imperial/Orcish/Elven/Ancient Nord",
-        "fWeaponSet" : "0x0|Plugin Name.esp"
+        "fWeaponSet" : "0x0|Plugin Name.esp",
+        "sFlags" : [ "NoRandomDual" ]
     }
 ]
 ```
