@@ -122,3 +122,10 @@ endFunction
 
 Setting **dontCompleteStartUntilPrepareStartReturns=true** allows you to run some code after the player is already teleported to the starting location, but before SUR does anything that it does after the teleportation: enabling controls, advancing the stage of SkyrimUnbound quest and MQ101, etc. With **dontCompleteStartUntilPrepareStartReturns=true** SUR will wait for this function to return before doing all of that. In most cases you don't need this and should keep dontCompleteStartUntilPrepareStartReturns on false (or better simply don't set it because false is the default value).
 One case in which you may want to use **dontCompleteStartUntilPrepareStartReturns=true** is if you want to show some messagebox or menu to the player after the start. If the player has other mods that add menus that pop up after the game start (like class selection), these menus will interfere with yours. By setting **dontCompleteStartUntilPrepareStartReturns=true** you show your message before SUR enables controls or advances the stage of the Skyrim Unbound quest or MQ101, therefore all menus from mods that wait for one of these things won't open until your menu is closed.
+```papyrus
+function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, string locationParam)
+    ; code that runs before teleportation
+    TeleportPlayer(dontCompleteStartUntilPrepareStartReturns = true)
+    ; code that runs after teleportation. SUR won't complete the start until the PrepareStart function returns.
+endFunction
+```
