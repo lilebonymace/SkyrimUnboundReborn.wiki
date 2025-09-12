@@ -47,28 +47,32 @@ Only for location types **"Bandit Camp"**, **"Warlock Lair"** and **"Vampire Lai
 Same as **fAdditionalFriendFactions**, but NPCs in these factions will only be made friends if they're in an interior cell (useful for tamed animals).
 
 ### conditions : object (optional)
-Conditions that restrict what starting options the player can get randomly if this location is selected by the player or randomly, and when this location is included into the randomization if the location is randomized. Conditions work in both directions. For example, **hasSpells : 1** prevents getting this location randomly if the location is randomized and the player selected to have 0 spells. Or if the player left the number of spells random and this location was selected by the player or randomly, then the player won't get 0 spells.
-All conditions are optional. If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.
-Conditions can be added to locations and location types. Conditions on the same level are combined via logical **AND**. Conditions on the location override the same conditions on its location type. The conditions on different levels that are not the same are combined via logical **AND**. You can also reset the condition on the location type by adding the same condition on the location with value -1 (for single number conditions) or [] (an empty array - for array conditions).
+Conditions that restrict what starting options the player can get randomly if this location is selected by the player or randomly, and when this location is included into the randomization if the location is randomized (i.e. conditions work in both directions). For example, **hasSpells : 1** prevents getting this location if the location is randomized and the player selected to have 0 spells. Or if the player left the number of spells random and this location was selected by the player or randomly, then the player won't get 0 spells. The player still can choose your location with any options they want manually. 
+
+All conditions are optional.  
+
+If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.  
+
+Conditions can be added to locations and location types. Conditions on the same level are combined via logical **AND**. Conditions on the location override the same conditions on its location type. Different conditions on the location and location type levels are combined via logical **AND**. You can also reset any condition on the location type by adding the same condition on the location with value -1 (for single number conditions) or [] (an empty array - for array conditions).
 
 Conditions:
-- **never : 1.** Never true.
-- **raceIs : string[].** Checks if the player race is one of these. Valid values: **"Argonian"**, **"Breton"**, **"Dark Elf"**, **"Imperial"**, **"High Elf"**, **"Khajiit"**, **"Nord"**, **"Orc"**, **"Redguard"**, **"Wood Elf"**. **raceIs** on a location overrides **raceIsNot** on the location type.
-- **raceIsNot : string[].** Checks if the player race is not one of these. **raceIsNot** on a location overrides **raceIs** on the location type.
-- **isVampire : 0/1.**
-- **isWerewolf : 0/1.**
-- **armorTypeIs : string[].** Checks if the player armor type is one of these. Valid values: "Clothes", "Light", "Heavy".
-- **isInRags : 0/1.** Checks if the player is in the **Rags** armor set.
-- **armorIs : form[].** **armorIs** on a location overrides **armorIsNot** and **armorAddToRandom** on the location type.
-- **armorIsNot : form[].** **armorIsNot** on a location overrides **armorIs** on the location type.
-- **armorAddToRandom : form[].** **armorIsNot** on a location overrides **armorIs** on the location type.
-- **headgearIs : string[].** Checks if the player **Headgear** is one of these. Valid values: "Nothing", "Default", "Hood".
-- **hasWeapon : 0/1.** Checks if the player has at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
-- **hasSpells : 0/1.** Checks if the player has at least one spell.
-- **hasWeaponOrSpells : 0/1.**
-- **wealthMin : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
-- **wealthMax : 1-4.**
-- **hasBounty : 0/1.**
+- **never : 1.** Never true. Allows to exclude this location from the randomization.
+- **raceIs : string[].** Allowed races. Valid values: **"Argonian"**, **"Breton"**, **"Dark Elf"**, **"Imperial"**, **"High Elf"**, **"Khajiit"**, **"Nord"**, **"Orc"**, **"Redguard"**, **"Wood Elf"**. **raceIs** on a location overrides **raceIsNot** on the location type.
+- **raceIsNot : string[].** Races that are not allowed. **raceIsNot** on a location overrides **raceIs** on the location type.
+- **isVampire : 0/1.** Whether the player must not/must be a vampire.
+- **isWerewolf : 0/1.** Whether the player must not/must be a werewolf.
+- **armorTypeIs : string[].** Allowed armor types. Valid values: **"Clothes"**, **"Light"**, **"Heavy"**.
+- **isInRags : 0/1.** Whether the player must not/must be in the **Rags** armor set.
+- **armorIs : form[].** Allowed armor sets or FormLists with allowed armor sets (nested formlists are not supported). It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. It's allowed to specify here armors that are not included into the randomization by default. For example, for faction starts the armor usually shouldn't be included into the randomization, but you can specify it in **armorIs** so that it will be auto selected with your location. **armorIs** on a location overrides **armorIsNot** and **armorAddToRandom** on the location type.
+- **armorIsNot : form[].** Armor sets or FormLists with armor sets that are not allowed (nested formlists are not supported). It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. **armorIsNot** on a location overrides **armorIs** on the location type. **armorIsNot** on the location has priority over **armorAddToRandom** on the location type if they contain same armor sets.
+- **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if this location is selected. It's recommended to use formlists so that other people can add more armors to it, if that makes sense in your case. **armorIsNot** on a location overrides **armorIs** on the location type. **armorAddToRandom** on the location has priority over **armorIsNot** on the location type if they contain same armor sets.
+- **headgearIs : string[].** Allowed values of the **Headgear** option. Valid values: **"Nothing"**, **"Default"**, **"Hood"**.
+- **hasWeapon : 0/1.** Whether the player must not/must have at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
+- **hasSpells : 0/1.** Whether the player must not/must have at least one spell.
+- **hasWeaponOrSpells : 0/1.** Whether the player must not/must have at least one weapon or spell.
+- **wealthMin : 1-4.** The minimum required wealth level. 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
+- **wealthMax : 1-4.** The maximum required wealth level. 
+- **hasBounty : 0/1.** Whether the player must not/must have a bounty on their head. Has priority over the **iAutoBounty** bounty chance.
 
 An example for a location that is by some reason only fits noble breton or high elf spell warriors (but actually only use conditions when they are really needed):
 ```json
