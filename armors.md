@@ -23,6 +23,9 @@ The armor type of this armor. Valid values: **"Clothes"**, **"Light"**, **"Heavy
 ### fAutoWeaponSet : form (optional)
 Allows to specify a weapon set that will be always given with this armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set. Does the same as **fAutoWeaponSetOn** for weapon sets, no need to use both.
 
+### fAddToLists : form[] (optional)
+Allows to add this armor set to the specified formlists.
+
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"AddToRandom"** - Includes this armor set into the randomization (new armors are not included into the randomization without this flag).
@@ -31,8 +34,8 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"VampireOutfit"** - Sets this armor set as only suitable for vampires. Prevents getting this armor set randomly if the player is vampire.
 - **"NoRandomHood"** - Prevents getting a college hood with this armor set when headgear is randomized, or getting this armor set when headgear is set to **Hood**.
 - **"NoRandomShield"** - Prevents getting a shield with this armor set when weapons are randomized, or getting this armor set randomly when one-handed combination is set to **Shield**. Not needed for clothes, since shields are not randomly given with clothes.
-- **"NoRandomDagger"** - Prevents getting only a dagger with no other weapons with this random set when weapons are randomized, or getting this armor set randomly if the player has selected to only have a dagger with no other weapons.
-- **"Scimitar"** - Prevents getting a 2H weapon or a 1H weapon other than scimitar or dagger with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to have those weapons. 
+- **"NoRandomDagger"** - Prevents getting only a dagger with no other weapons with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to only have a dagger with no other weapons.
+- **"Scimitar"** - Prevents getting a 2H weapon or a 1H weapon other than scimitar or dagger with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to have a 2H weapon or a 1H weapon other than scimitar or dagger. 
 
 ## Template
 
