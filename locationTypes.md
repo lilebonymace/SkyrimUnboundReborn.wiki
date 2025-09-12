@@ -89,7 +89,7 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "sDescription" : "Location type description.",
         "fQuest" : "0x0|Plugin Name.esp",
         "sParam" : "CustomParameter",
-        "sAutoLocalInhabitant" : "Region/Settlement",
+        "sAutoLocalInhabitant" : "Disabled/Region/Settlement",
         "iAutoBounty" : [ 250, 2500, 0-100 ],
         "conditions" : {
             "never" : 1,
