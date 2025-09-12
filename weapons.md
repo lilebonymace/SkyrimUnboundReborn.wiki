@@ -19,6 +19,10 @@ If your weapon belongs to one of the default weapon sets, this must be the name 
 ### fWeaponSet : form (optional)
 If your weapon belongs to an addon-added weapon set, this is the **FormList** of that weapon set (the record specified in **fWeaponSet** for that [weapon set](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/weaponSets)). This can be used to add weapons to weapon sets added by other addons, as well as to the ones from your addon if you don't want to pre-fill the formlist (if you pre-fill it, you don't need to use this property).
 
+### sFlags : string[] (optional)
+Flags here are strings in the array. To add a flag, add it to the array. Flags:
+- **"NoRandomDual"** - If this is a 1H weapon, prevents getting this weapon in both hands if "One-Handed Combination" is random. Useful for unique 1H weapons.
+
 ## Template
 
 ```json
