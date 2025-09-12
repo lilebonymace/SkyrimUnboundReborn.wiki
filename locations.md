@@ -47,11 +47,13 @@ Only for location types **"Bandit Camp"**, **"Warlock Lair"** and **"Vampire Lai
 Same as **fAdditionalFriendFactions**, but NPCs in these factions will only be made friends if they're in an interior cell (useful for tamed animals).
 
 ### conditions : object (optional)
-Conditions that restrict what starting options the player can get randomly if this location is selected by the player or randomly, and when this location is included into the randomization if the location is randomized (i.e. conditions work in both directions). For example, **hasSpells : 1** prevents getting this location if the location is randomized and the player selected to have 0 spells. Or if the player left the number of spells random and this location was selected by the player or randomly, then the player won't get 0 spells. The player still can choose your location with any options they want manually. 
+Conditions that restrict what starting options the player can get randomly if this location is selected by the player or randomly, and when this location is included into the randomization if the location is randomized (i.e. conditions work in both directions). For example, **hasSpells : 1** (which means that the player must have spells with this location) prevents getting this location if the location is randomized and the player selected to have 0 spells. Or if the player left the number of spells random and this location was selected by the player or randomly, then the player won't get 0 spells. The player still can choose your location with any options they want manually. 
 
 All conditions are optional.  
 
 If there are no locations with matching conditions in the location types and holds selected in the MCM, SUR ignores all conditions.  
+
+It's recommended to only use conditions to exclude combinations of options that make no sense with your location, rather than just selecting the options that you like more. This makes it consistent with the conditions on default locations and prevents the situation when SUR can't find a matching location and has to ignore all conditions.   
 
 Conditions can be added to locations and location types. Conditions on the same level are combined via logical **AND**. Conditions on the location override the same conditions on its location type. Different conditions on the location and location type levels are combined via logical **AND**. You can also reset any condition on the location type by adding the same condition on the location with value -1 (for single number conditions) or [] (an empty array - for array conditions).
 
