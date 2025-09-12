@@ -24,7 +24,7 @@ The armor type of this armor. Valid values: **"Clothes"**, **"Light"**, **"Heavy
 Allows to specify a weapon set that will be always given with this armor set if **Weapon Set** is **Random** in the MCM. The form is the same **FormList** that you specified in **fWeaponSet** for your weapon set. Does the same as **fAutoWeaponSetOn** for weapon sets, no need to use both.
 
 ### fAddToLists : form[] (optional)
-Allows to add this armor set to the specified FormLists.
+Allows to add this armor set to the specified FormLists. Useful to add armor sets to [default armor lists](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Default-armor-lists) or armor lists used in location conditions of addon-added locations.
 
 ### sFlags : string[] (optional)
 Flags here are strings in the array. To add a flag, add it to the array. Flags:
