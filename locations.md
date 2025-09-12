@@ -60,8 +60,8 @@ Conditions:
 - **isInRags : 0/1.** Check is the player is in the **Rags** armor set.
 - **isVampire : 0/1.**
 - **isWerewolf : 0/1.**
-- **wealthIsOrLowerThan : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
-- **wealthIsOrHigherThan : 1-4.**
+- **wealthMin : 1-4.** 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
+- **wealthMax : 1-4.**
 
 An example for a location that is by some reason only fits noble breton or high elf spell warriors (but actually only use conditions when they are really needed):
 ```json
@@ -70,7 +70,7 @@ An example for a location that is by some reason only fits noble breton or high 
     "hasSpells": 1,
     "hasWeapon" : 1,
     "isInArmor" : 1,
-    "wealthIsOrHigherThan" : 3
+    "wealthMin" : 3
 }
 ```
 
@@ -130,8 +130,8 @@ The following factions are already included in these formlists and therefore wor
             "isInRags" : 0-1,
             "isVampire" : 0-1,
             "isWerewolf" : 0-1,
-            "wealthIsOrLowerThan" : 1-4,
-            "wealthIsOrHigherThan" : 1-4
+            "wealthMin" : 1-4,
+            "wealthMax" : 1-4
         },
         "sFlags" : [ "DisableNearbyPredators", "AlwaysGiveLightIfRandom" ]
     }
