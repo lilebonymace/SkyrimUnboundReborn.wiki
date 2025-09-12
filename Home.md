@@ -1,11 +1,3 @@
--
--
--
-# The documentation is being updated for SUR v3.0.0. Wait until i update it
--
--
--
-
 This wiki contains documentation for the extension framework of **Skyrim Unbound Reborn** ([LE](https://www.nexusmods.com/skyrim/mods/98850) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/27962)).
 
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
