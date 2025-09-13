@@ -88,7 +88,7 @@ An example for a location that is by some reason only fits noble breton or high 
 ```
 
 #### Notes about armorIs/armorIsNot/armorAddToRandom:
-- For default armor sets you must specify here the corresponding **ArmorSets_...** leveled list from Skyrim Unbound.esp. For addon-added armor sets you must specify here the same form as in **fArmorSet**. 
+- For default armor sets you must specify here the corresponding **ArmorSets_...** (not **ArmorSet_...**) leveled list from Skyrim Unbound.esp. For addon-added armor sets you must specify here the same form as in **fArmorSet**. 
 - It's recommended to use formlists so that other people can add more armors to them, if that makes sense in your case. Also, if there are [already existing formlists](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Default-armor-lists) in SUR that you can use, use them.
 - There are armor filters such as the **"Only Entry-Level Armors"** option, randomization restrictions (clothes must not be given with shields, heavy armor must not be given with only a dagger as a weapon) and [armor flags](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/armors#sflags--string-optional) that are applied on top of these conditions. For example, if your location doesn't include any entry-level armors but the player enabled **"Only Entry-Level Armors"**, your locations will be excluded from the randomization. Or if your locations includes both entry-level armors and non-entry-level armors, only entry level armors will be given with your location.
 
