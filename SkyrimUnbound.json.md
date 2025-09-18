@@ -4,7 +4,7 @@
 
 **PapyrusUtil** ([LE](https://www.nexusmods.com/skyrim/mods/58705) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/13048)) is required for any changes in this json to be applied.
 
-Default contents:
+## Default contents:
 ```json
 {
 	"int" : 
