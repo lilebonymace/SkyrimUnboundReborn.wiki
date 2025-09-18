@@ -1,5 +1,5 @@
 
-# SkyrimUnbound Quest Stages
+# Quest Stages
 
 The SkyrimUnbound quest has the following stages that you can check:
 * **10** - The player closed the character creation menu and got controls.
