@@ -86,6 +86,7 @@ An example for a location that is by some reason only fits noble breton or high 
     "wealthMin" : 3
 }
 ```
+For the list of default conditions, see [Conditions on default locations, location types and holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Conditions-on-default-locations,-location-types-and-holds).
 
 #### Notes about armorIs/armorIsNot/armorAddToRandom:
 - For default armor sets you must specify here the corresponding **ArmorSets_...** (not **ArmorSet_...**) leveled list from Skyrim Unbound.esp. For addon-added armor sets you must specify here the same form as in **fArmorSet**. 
