@@ -46,7 +46,7 @@ Everything in commas here is specific to SUR addons and is described in this wik
 
 ## Addon structure
 
-An addon made using the SUR extension framework always has a **.json** file in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It the main file of the addon that defines all the new options that the addon adds, and it can be the only file. See [Addon JSONs](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#addon-jsons) for more details.\
+An addon made using the SUR extension framework always has a **.json** file in **Data\SKSE\Plugins\SkyrimUnbound\Addons**. It the main file of the addon that defines all the new options that the addon adds, and it can be the only file. See [Addon JSONs](#addon-jsons) for more details.\
 Addons can also have other files, depending on what the addon does: an **.esp** plugin, Papyrus scripts (**.pex**), **.txt** translation files and any other files you want. For most addons you only need a JSON and a small .esp.
 
 ## Addon examples
@@ -62,14 +62,14 @@ The mods that official addons are avaiable for and most of the community addons 
 
 1. Read this wiki page to the end.
 
-2. Create an empty .json for your addon in **Data\SKSE\Plugins\SkyrimUnbound\Addons** (or start with the [top-level template](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#template)):
+2. Create an empty .json for your addon in **Data\SKSE\Plugins\SkyrimUnbound\Addons** (or start with the [top-level template](#template)):
 ```json
 {
 
 }
 ```
 
-3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki#structure) to your JSON and fill them according to their wiki pages.\
+3. Define the options that you want to add (or remove). To do that, add the corresponding [top-level blocks](#structure) to your JSON and fill them according to their wiki pages.\
 For example, if you're going to add a new location, you'll need a [locations](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations) block. And if you want to add a new location type for it, you'll need a [locationTypes](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locationTypes) block as well.\
 If necessary, create other files, such as an .esp or Papyrus scripts.
 
