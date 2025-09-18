@@ -16,7 +16,9 @@ A **Faction** record, the **"Crime Faction"** of this hold (the faction reponsib
 ### conditions : object (optional)
 
 Conditions:
-- **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if the selected starting location is in this hold. Also read [Notes about armorIs/armorIsNot/armorAddToRandom](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations#notes-about-armorisarmorisnotarmoraddtorandom)
+- **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if the selected starting location is in this hold. Also read [Notes about armorIs/armorIsNot/armorAddToRandom](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/locations#notes-about-armorisarmorisnotarmoraddtorandom).
+
+For the list of default conditions, see [Conditions on default locations, location types and holds](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Conditions-on-default-locations,-location-types-and-holds).
 
 ## Template
 
