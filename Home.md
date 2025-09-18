@@ -4,3 +4,4 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 
 Pages:
 * [Extension Framework](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Extension-Framework). Extension framework allows to create addons that add more available starting options: locations, armors, weapons, items, spells. Addons can also remove default spells and staffs.
+* [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json)
