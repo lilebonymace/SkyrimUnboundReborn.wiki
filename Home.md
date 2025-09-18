@@ -1,6 +1,6 @@
 This wiki contains documentation for **Skyrim Unbound Reborn** ([LE](https://www.nexusmods.com/skyrim/mods/98850) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/27962)).
 
-Feel free to ask me for help or suggest new features (i don't promise to add everything people ask, though).
+Feel free to ask me for help or suggest new features (i don't promise to add everything people ask for, though).
 
 Pages:
 * [Extension Framework](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Extension-Framework) - Allows to create addons that add more available starting options: locations, armors, weapons, items, spells. Addons can also remove default spells and staffs.
