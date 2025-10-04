@@ -10,14 +10,14 @@ Inn, Player Home, Docks:
 Bandit Camp:
 ```json
 {
-    "hasSpells" : 1
+    "hasWeaponOrSpells" : 1
 }
 ```
 
 Warlock Lair:
 ```json
 {
-    "hasWeaponOrSpells" : 1
+    "hasSpells" : 1
 }
 ```
 
