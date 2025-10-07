@@ -21,5 +21,5 @@ Faction armors:
 Armor traits lists:
 - **ArmorsMage (0x8045DB)** - Armor flag **MageOutfit** adds armor sets to this list.
 - **ArmorsVampire (0xC90E80)** - Armor flag **VampireOutfit** adds armor sets to this list.
-- **ArmorsRich (0xD4C39F)** - For these armors the chances of Beggar and Poor wealth sets are decreased and the chances for Medium and Wealthy sets are incresed.
+- **ArmorsRich (0xD4C39F)** - For these armors the chances of Beggar and Poor wealth sets are decreased and the chances for Medium and Wealthy sets are increased.
 - **ArmorsWithReducedSteelWeaponsChance (0x8045D1)** - Armors in this list have a 1/3 chance of getting steel weapons when **Weapon Set** is Random, instead of a 1/2 chance.
