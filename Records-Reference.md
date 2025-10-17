@@ -30,8 +30,11 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 
 Misc:
 - **CharGenOutfit (0xDA75B4)** - The player outfit in the starting room before the starting equipment is given (not used if the global setting "Clothes in Starting Room" is disabled).
+
 - **RefsToEnableForNonDragonborn (0x66019D)** - ObjectReferences to enable if the player is non-dragonborn and disable otherwise.
+
 - **SkyrimUnboundBeggarClothes (0x95CBCF)** - Beggar armor parts, used in dialogue conditions to disable some NPC dialogues if the player looks like a beggar.
+
 - **BanditCampFactions + BanditCampFactionsInteriorOnly / WalorkLairFactions + WalorkLairFactionsInteriorOnly / VampireLairFactions + VampireLairFactionsInteriorOnly** - NPCs in these factions in the starting location are made friendly with the player when the player starts in a Bandit Camp/Warlock Lair/Vampire Lair. NPCs in "InteriorOnly" factions are only made friendly with the player if they're in an interior cell. These lists can be extended for specific locations via the extension framework (properties fAdditionalFriendFactions/fAdditionalFriendFactionsInteriorOnly on location or location type).
 
 **AddToRandom** lists for vanilla races. These armors are added to the randomization depending on the player race:
