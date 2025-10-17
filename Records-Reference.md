@@ -51,13 +51,21 @@ Misc:
 
 Other lists of armor sets:
 - **ArmorsImperialFaction (0xD5B6A1)** - Used in the **armorIs** condition for **Faction Headguarters > Imperial**.
+
 - **ArmorsStormcloak (0xD5B6A2)** - Used in the **armorIs** condition for **Faction Headguarters > Stormcloak**.
+
 - **ArmorsClothes/ArmorsLight/ArmorsHeavy** - All SUR armor sets for each armor type. Adding armor sets to these formlists is not allowed and must only be done via SUR extension framework. You can remove armor sets from these formlists to remove them from SUR, or move them between these lists if you have mods changing armor type of some of these armors.
+
 - **ArmorsRandom** - Armor sets included into the randomization. Armor flag **AddToRandom** adds armor sets to this list.
+
 - **ArmorsEntryLevel** - Entry-level armor sets. Armor flag **EntryLevelArmor** adds armor sets to this list.
+
 - **ArmorsMage (0x8045DB)** - Armor flag **MageOutfit** adds armor sets to this list.
+
 - **ArmorsVampire (0xC90E80)** - Armor flag **VampireOutfit** adds armor sets to this list.
+
 - **ArmorsRich (0xD4C39F)** - For these armors the chances of Beggar and Poor wealth sets are decreased and the chances for Medium and Wealthy sets are increased.
+
 - **ArmorsWithReducedSteelWeaponsChance (0x8045D1)** - Armors in this list have a 1/3 chance of getting steel weapons when **Weapon Set** is Random, instead of a 1/2 chance.
 
  
