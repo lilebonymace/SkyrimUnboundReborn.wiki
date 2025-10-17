@@ -37,7 +37,7 @@ Misc:
 
 - **BanditCampFactions + BanditCampFactionsInteriorOnly / WalorkLairFactions + WalorkLairFactionsInteriorOnly / VampireLairFactions + VampireLairFactionsInteriorOnly** - NPCs in these factions in the starting location are made friendly with the player when the player starts in a Bandit Camp/Warlock Lair/Vampire Lair. NPCs in "InteriorOnly" factions are only made friendly with the player if they're in an interior cell. These lists can be extended for specific locations via the extension framework (properties fAdditionalFriendFactions/fAdditionalFriendFactionsInteriorOnly on location or location type).
 
-**AddToRandom** lists for vanilla races. These armors are added to the randomization depending on the player race:
+**armorAddToRandom** lists for vanilla races. These armors are added to the randomization depending on the player race:
 - **ArmorsArgonianRacialAddToRandom (0xD658A3)**
 - **ArmorsBretonRacialAddToRandom (0xD658A4)**
 - **ArmorsDarkElfRacialOrSolstheimAddToRandom (0xD658A5)** - The same list is used as an **addToRandom** list for Solstheim hold.
