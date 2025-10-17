@@ -16,4 +16,4 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 
 **External Pages:**
 
-- **Patching conditions for Skyrim Unbound Reborn** - Contains info about various conditions that you can use to check whether the player is dragonborn, a thane of Whiterun, whether the dragons are enabled or appeared, whether the player already fought dragons or absorbed a dragon soul.
+- **[Patching conditions for Skyrim Unbound Reborn](https://www.nexusmods.com/skyrimspecialedition/articles/3860)** - Contains info about various conditions that you can use to check whether the player is dragonborn, a thane of Whiterun, whether the dragons are enabled or appeared, whether the player already fought dragons or absorbed a dragon soul.
