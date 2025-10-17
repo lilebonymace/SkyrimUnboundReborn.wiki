@@ -2,10 +2,10 @@ This wiki contains documentation for **Skyrim Unbound Reborn** ([LE](https://www
 
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask for, though).
 
-Pages:
+**Pages:**
 * [Extension Framework](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Extension-Framework) - Allows to create addons that add more available starting options: locations, armors, weapons, items, spells. Addons can also remove default spells and staffs.
 
-* [Quest Stages and Mod Events](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Quest-Stages-and-Mod-Events)
+* [Quest Stages and Mod Events](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Quest-Stages-and-Mod-Events) - Allow to track the progress of the game start.
 
 * [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json) - Stores the values of the General Settings from the MCM and includes some additional settings.
 
