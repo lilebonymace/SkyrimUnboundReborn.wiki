@@ -1,4 +1,4 @@
-This page lists various records in Skyrim Unbound.esp that you can edit to customize the mod. It's not recommended to edit other records unless you know what you're doing, otherwise you can break stuff.
+This page lists various records in Skyrim Unbound.esp that you can edit to customize the mod. It's not recommended to edit other records unless you check all the references where they're used and how they're used, otherwise you can break stuff.
 
 ## ObjectReferences
 
