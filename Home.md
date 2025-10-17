@@ -3,12 +3,17 @@ This wiki contains **Skyrim Unbound Reborn** ([LE](https://www.nexusmods.com/sky
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask for, though).
 
 **Pages:**
-* [Extension Framework](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Extension-Framework) - Allows to create addons that add more available starting options: locations, armors, weapons, items, spells. Addons can also remove default spells and staffs.
 
-* [Quest Stages and Mod Events](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Quest-Stages-and-Mod-Events) - Allow to track the progress of the game start.
+- [Extension Framework](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Extension-Framework) - Allows to create addons that add more available starting options: locations, armors, weapons, items, spells. Addons can also remove default spells and staffs.
 
-* [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json) - Stores the values of the General Settings from the MCM and includes some additional settings.
+- [Quest Stages and Mod Events](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Quest-Stages-and-Mod-Events) - Allow to track the progress of the game start.
 
-* [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json) - Allows to change the balance of the randomization such as random counts of items.
+- [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json) - Stores the values of the General Settings from the MCM and includes some additional settings.
 
-* [Records Reference](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Records-Reference) - Records in Skyrim Unbound.esp that you can edit to customize the mod.
+- [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json) - Allows to change the balance of the randomization such as random counts of items.
+
+- [Records Reference](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Records-Reference) - Records in Skyrim Unbound.esp that you can edit to customize the mod.
+
+**External Pages:**
+
+- **Patching conditions for Skyrim Unbound Reborn** - Contains info about various conditions that you can use to check whether the player is dragonborn, a thane of Whiterun, whether the dragons are enabled or appeared, whether the player already fought dragons or absorbed a dragon soul.
