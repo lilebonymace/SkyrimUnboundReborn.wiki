@@ -7,4 +7,4 @@ Pages:
 * [Quest Stages and Mod Events](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Quest-Stages-and-Mod-Events)
 * [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json) - Stores the values of the General Settings from the MCM and includes some additional settings.
 * [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json) - Allows to change the balance of the randomization such as random counts of items.
-* [Default armor lists](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Default-armor-lists)
+* [Records Reference](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Records-Reference) - Records in Skyrim Unbound.esp that you can edit to customize the mod.
