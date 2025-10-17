@@ -1,4 +1,4 @@
-This wiki contains **Skyrim Unbound Reborn** ([LE](https://www.nexusmods.com/skyrim/mods/98850) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/27962)) documentation for mod authors and advanced users.
+This wiki contains **Skyrim Unbound Reborn** ([LE](https://www.nexusmods.com/skyrim/mods/98850) | [SE](https://www.nexusmods.com/skyrimspecialedition/mods/27962)) documentation for mod authors and advanced users on how to extend SUR options, customize SUR beyond the MCM settings and integrate your mods with it.
 
 Feel free to ask me for help or suggest new features (i don't promise to add everything people ask for, though).
 
