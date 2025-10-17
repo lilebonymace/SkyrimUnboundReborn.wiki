@@ -1,5 +1,3 @@
-# Records you can edit to customize the mod
-
 ## ObjectReferences
 
 - **SkyrimUnboundMarkerCharGen (0x1C9814)** - Sets the exact position in the starting room that the player starts at. Can be safely moved to a different cell.
