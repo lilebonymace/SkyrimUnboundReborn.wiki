@@ -132,7 +132,7 @@ endFunction
 
 ## Scripting Tips
 
-To manipulate or even retrieve a non-persistent ObjectReference or Actor, it must be loaded. If you need to do that, you can either edit the record by adding a Persistent flag to it or retrieve and manipulate it only when it's loaded. The latter can be done after the teleportation if the object is within the loaded area. For example this code retrieves and unlocks a non-persistent locked chest in the **Bandit Camp > Ruins of Bthalft** location (called after the teleportation).
+To manipulate or even retrieve a non-persistent ObjectReference or Actor, it must be loaded. If you need to do that, you can either edit the record by adding a Persistent flag to it or retrieve and manipulate it only when it's loaded. The latter can be done after the teleportation if the object is within the loaded area. For example this code retrieves and unlocks a non-persistent locked chest in the **Bandit Camp > Ruins of Bthalft** location (called after the teleportation when the player starts in Bthalft).
 ```papyrus
 (Game.GetFormFromFile(0xFEADF, "Skyrim.esm") as ObjectReference).Lock(false, false)
 ```
