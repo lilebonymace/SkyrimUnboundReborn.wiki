@@ -129,3 +129,10 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
     ; code that runs after teleportation. SUR won't complete the start until the PrepareStart function returns.
 endFunction
 ```
+
+## Scripting Tips
+
+To manipulate or even retrieve non-persistent objects, they must be loaded. If you need to do that, you can either add a Persistent flag to them or retrieve and manipulate them only when they are loaded. The latter can be done after the teleportation if the object is within the loaded area. For example this code retrieves and unlocks a non-persistent locked chest in the Bandit Camp > Ruins of Bthalft location (called after the teleportation).
+```papyrus
+(Game.GetFormFromFile(0xFEADF, "Skyrim.esm") as ObjectReference).Lock(false, false)
+```
