@@ -119,7 +119,7 @@ The following factions are already included in these formlists and therefore wor
 - **Warlock Lair**: **WarlockFaction**, **NecromancerFaction**, **WarlockAllyFaction**, **SkeletonFaction**
 - **Vampire Lair**: **VampireFaction**, **VampireThrallFaction**, **DLC1VampireCompanionFaction**, interior-only: **WolfFaction**
 
-For the default locations SUR also does various additional preparations, such as unlocking locked chest and doors or giving the player the key, disabling or activating triggerboxes that trigger voice lines or scenes or make the NPCs attack you. It's recommended to do the same for addon-added locations via [a script](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
+For the default locations SUR also does various additional preparations, such as unlocking locked chests and doors or giving the player the key, disabling or activating triggerboxes that trigger NPC voice lines/scenes or make the NPCs attack you. It's recommended to do the same for addon-added locations when needed, via [a script](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
 
 ## Limitations
 
