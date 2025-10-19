@@ -119,10 +119,13 @@ The following factions are already included in these formlists and therefore wor
 - **Warlock Lair**: **WarlockFaction**, **NecromancerFaction**, **WarlockAllyFaction**, **SkeletonFaction**
 - **Vampire Lair**: **VampireFaction**, **VampireThrallFaction**, **DLC1VampireCompanionFaction**, interior-only: **WolfFaction**
 
+For the default locations SUR also does various additional preparations, such as unlocking locked chest and doors or giving the player the key, disabling or activating triggerboxes that trigger voice lines or scenes or make the NPCs attack you. It's recommended to do the same for addon-added locations via [a script](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Locations-with-Scripts).
+
 ## Limitations
 
 Starting locations in Helgen or very nearby are probably a bad idea since v3.0.0 makes it so the MQ101 quest is only completed after the player is teleported to the starting location. Therefore, if you start in Helgen, you'll likely see how it's transformed.
 
+#
 ## Template
 
 ```json
