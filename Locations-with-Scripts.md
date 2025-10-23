@@ -4,7 +4,7 @@ It's possible to run a custom Papyrus script when your starting in your location
 
 ## Examples
 
-See the Orc Strongholds addon.
+See the Orc Strongholds, Thalmor and Bruma addons.
 
 ## Getting Started
 
