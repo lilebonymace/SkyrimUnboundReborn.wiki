@@ -170,7 +170,7 @@ Starting locations in Helgen or very nearby are probably a bad idea since v3.0.0
 
 ## Examples
 
-See the Orc Strongholds addon and the **Bruma** addon.
+See the Orc Strongholds, Thalmor and Bruma addons.
 
 ## Local Inhabitant for mod-added settlements
 
