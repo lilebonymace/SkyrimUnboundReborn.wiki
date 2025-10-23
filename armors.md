@@ -80,3 +80,4 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
     }
 ]
 ```
+For an example with custom leveled lists check the Thalmor addon. It uses leveled lists that have the same structure as the default SUR ones, though this structure is not required.
