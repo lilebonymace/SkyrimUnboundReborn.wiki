@@ -53,7 +53,7 @@ Addons can also have other files, depending on what the addon does: an **.esp** 
 
 There are:
 - Official addons that are always installed and work when you have certain mods: nordic weapons from CC Fishing and addons for some mods.
-- Official addons available in the installer: Orc Strongholds and addons for some mods.
+- Official addons available in the installer for vanilla content and mods.
 - Addons made by the community. 
 
 The mods that official addons are avaiable for and most of the community addons are listed at the end of the [Compatibility](https://www.nexusmods.com/skyrimspecialedition/articles/1470) article.
