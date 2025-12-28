@@ -12,7 +12,7 @@ Feel free to ask me for help or suggest new features (i don't promise to add eve
 
 - [SkyrimUnbound.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnbound.json) - Stores the values of the General Settings from the MCM and includes some additional settings.
 
-- [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json) - Allows to change the balance of the randomization such as random counts of items.
+- [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json) - Allows to change the balance of the randomization, such as random counts of items.
 
 - [Records Reference](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/Records-Reference) - Records in Skyrim Unbound.esp that you can edit to customize the mod.
 
