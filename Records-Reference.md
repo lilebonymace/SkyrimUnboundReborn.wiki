@@ -10,6 +10,8 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 
 - **AdventurerCommentsLocsDiscoveredReq** - If you're a local inhabitant at some settlement, this is the number of locations that the player must discover for the people of this settlement to call you an adventurer. Default: 11.
 
+- **SkyrimUnboundStartingRoomGameHour** - Game hour (0.0-12.99(9)) set in the starting room. Default: 12.
+
 ## LeveledItems
 
 - **ArmorSets_..., ArmorSet_..., ArmorPart_...** - Leveled lists for armors that the player can get. The default armor lists are structured in the following way: the main list is ArmorSets_..., it includes one or multiple ArmorSet_... lists for each armor set, each of which contains ArmorPart_... lists for each armor part that the armor set contains. This structure is not technically required, it's choosen because it allows to easily add more armor parts and armor sets. Armor leveled lists include the default headgear (the one that's given if Headgear="Default" in the MCM, it won't be given if a different option is selected). Armor leveled lists also include shields, if the armor has a matching shield (it won't be given if a shield wasn't selected). Shield_DefaultClothes / Shield_DefaultLightArmor / Shield_DefaultHeavyArmor are the default shields that are given if the armor leveled list doesn't include any shield.
