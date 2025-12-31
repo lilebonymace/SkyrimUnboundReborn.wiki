@@ -10,7 +10,7 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 
 - **AdventurerCommentsLocsDiscoveredReq** - If you're a local inhabitant at some settlement, this is the number of locations that the player must discover for the people of this settlement to call you an adventurer. Default: 11.
 
-- **SkyrimUnboundStartingRoomGameHour** - Game hour (0.0-23.99(9)) set in the starting room. Default: 12.
+- **SkyrimUnboundStartingRoomGameHour** - Game hour (0.0-23.99) set in the starting room. Default: 12.
 
 ## LeveledItems
 
