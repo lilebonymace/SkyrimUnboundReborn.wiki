@@ -21,6 +21,13 @@ Warlock Lair:
 }
 ```
 
+Homeless Shelter:
+```json
+{
+    "wealthMax" : 3
+}
+```
+
 (Orc Strongholds addon) Orc Stronghold:
 ```json
 {
