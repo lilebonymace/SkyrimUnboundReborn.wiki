@@ -64,8 +64,22 @@ Faction Heaquarters > Stormcloaks:
 }
 ```
 
+(Thalmor addon) Faction Headquarters > Thalmor:
+```json
+{
+    "never" : 1,
+    "raceIs" : [ "High Elf" ],
+    "armorIs" : [ "0xE73|Skyrim Unbound Addon - Thalmor.esp" ],
+    "headgearIs" : [ "Nothing", "Default" ],
+    "hasWeapon" : 1,
+    "hasSpells" : 1,
+    "wealthMin" : 3
+}
+```
+
 Temples > Raven Rock Temple:
 ```json
 {
     "raceIs" : [ "Dark Elf" ]
 }
+```
