@@ -61,7 +61,7 @@ Conditions:
 - **never : 1.** Never true. Allows to exclude this location from the randomization.
 - **raceIs : string[].** Allowed races. Valid values: **"Argonian"**, **"Breton"**, **"Dark Elf"**, **"Imperial"**, **"High Elf"**, **"Khajiit"**, **"Nord"**, **"Orc"**, **"Redguard"**, **"Wood Elf"**. **raceIs** on a location overrides **raceIsNot** on the location type.
 - **raceIsNot : string[].** Races that are not allowed. **raceIsNot** on a location overrides **raceIs** on the location type.
-- **sexIs : string.** Valid values: **M**, **F**, **Any**.
+- **sexIs : string.** Valid values: **"M"**, **"F"**, **"Any"**.
 - **isVampire : 0/1.** Whether the player must not/must be a vampire.
 - **isWerewolf : 0/1.** Whether the player must not/must be a werewolf.
 - **armorTypeIs : string[].** Allowed armor types. Valid values: **"Clothes"**, **"Light"**, **"Heavy"**.
