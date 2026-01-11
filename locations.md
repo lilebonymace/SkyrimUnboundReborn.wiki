@@ -149,6 +149,7 @@ Starting locations in Helgen or very nearby are probably a bad idea since v3.0.0
             "never" : 1,
             "raceIs" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
             "raceIsNot" : [ "Argonian", "Breton", "Dark Elf", "Imperial", "High Elf", "Khajiit", "Nord", "Orc", "Redguard", "Wood Elf" ],
+            "sexIs" : "M/F",
             "isVampire" : 0-1,
             "isWerewolf" : 0-1,
             "armorTypeIs" : [ "Clothes", "Light", "Heavy" ],
