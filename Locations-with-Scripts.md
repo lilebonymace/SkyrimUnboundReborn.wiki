@@ -28,6 +28,7 @@ function PrepareStart(ObjectReference teleportMarker, string locationTypeParam, 
     TeleportPlayer()
     Utility.Wait(0.1) ; the player is already teleported, but this will wait until the loading screen ends
     Debug.Messagebox("Hello, world!")
+    Stop()
 endFunction
 ```
 
