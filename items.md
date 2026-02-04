@@ -36,6 +36,12 @@ For menu-type options only. One element of this array is one option inside the m
 - **sName : string (optional)** - The name of this menu option. If this property is not set, the name will be extracted from the item set in **fItem**. Leveled lists don't have names, so you have to specify a name if you use one.
 - **fItemByWealth : form[] (optional)** - Same as **fItemByWealth** for Disabled-Enabled-Random-type options.
 
+### sDefaultOption : string (optional)
+Sets the option selected by default in the MCM. Valid values: "Enabled" (not for menu-type options), "Random". If not set, the default value is "Disabled". Use fDefaultOption to choose a specific item for menu-type option
+
+### fDefaultOption : form (optional)
+For menu-type options only. Sets the option selected by default in the MCM. Accepts the same form that you used in fItem inside "options"/in the formlist. If not set, the default value is "Disabled". Use sDefaultOption to make "Random" the default option. 
+
 ## Template
 
 For **Disabled-Enabled-Random-type** options:
@@ -46,7 +52,8 @@ For **Disabled-Enabled-Random-type** options:
         "fItem" : "0x0|Plugin Name.esp",
         "iCount" : 1,
         "sName" : "MCM Option Name",
-        "fItemByWealth" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ]
+        "fItemByWealth" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
+        "sDefaultOption" : "Random/Enabled"
     }
 ]
 ```
@@ -66,7 +73,9 @@ For **menu-type** options:
                 "sName" : "Menu Option Name",
                 "fItemByWealth" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ]
             }
-        ]
+        ],
+        "sDefaultOption" : "Random",
+        "fDefaultOption" : "0x0|Plugin Name.esp"
     }
 ]
 ```
