@@ -4,8 +4,6 @@ New item options. One element of this array is one MCM option. There are two typ
 1. **Disabled-Enabled-Random-type** options. These options represent one item (or a set of items given at once) that the player can set to **Disabled**, **Enabled** or **Random** (50% chance).
 2. **Menu-type** options: **Disabled** + **Random** + any number of menu options. These options represent a type of items (or sets of items given at once), from which the player can select a certain item or set it to **Disabled** or **Random** (a random option from the available ones with 100% chance).
 
-Both types of options are set to **Disabled** by default.
-
 If you want to change what the default item options give, you need not to create an addon but to edit SUR leveled lists.
 
 ## Properties
