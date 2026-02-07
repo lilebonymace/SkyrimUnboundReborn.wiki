@@ -26,7 +26,7 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 
 - **SkyrimUnboundGems** - The possible gems that the player can get. The gems are added with count 2 if the Wealth is "Wealthy", this is hardcoded.
 
-- **SkyrimUnboundLantern** - The possible lanterns that the player can get. If this list has at least 1 item, a "Lantern" item option appears in the MCM. The lanterns from lantern mods that SUR supports are added to this list via a script.
+- **SkyrimUnboundLantern** - The possible lanterns that the player can get. If this list has at least 1 item, a "Lantern" item option appears in the MCM. The lanterns from lantern mods that SUR has built in support for are added to this list via a script.
 
 ## FormLists
 
