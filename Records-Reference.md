@@ -22,7 +22,7 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 
 - **SkyrimUnboundDrinksCheap / SkyrimUnboundDrinksCommon / SkyrimUnboundDrinksNoble** - The possible drinks that the player can get depending on their Wealth (Beggar+Poor/Medium/Wealthy respectively). The number of drinks that the player can get can be changed in [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json). 
 
-- **SkyrimUnboundPotionsCommon + SkyrimUnboundPotionsCommonMagic / SkyrimUnboundPotionsNoble + SkyrimUnboundPotionsNobleMagic** - The possible potions that the player can get depending on their Wealth (Poor+Medium/Wealthy respectively; with the Beggar wealth set potions are not available). Potions for mages must be added to the "Magic" lists and the rest must be added to the normal lists. The number of potions that the player can get can be changed in [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json). 
+- **SkyrimUnboundPotionsCommon+SkyrimUnboundPotionsCommonMagic / SkyrimUnboundPotionsNoble+SkyrimUnboundPotionsNobleMagic** - The possible potions that the player can get depending on their Wealth (Poor+Medium/Wealthy respectively; with the Beggar wealth set potions are not available). Potions for mages must be added to the "Magic" lists and the rest must be added to the normal lists. The number of potions that the player can get can be changed in [SkyrimUnboundBalance.json](https://github.com/lilebonymace/SkyrimUnboundReborn/wiki/SkyrimUnboundBalance.json). 
 
 - **SkyrimUnboundGems** - The possible gems that the player can get. The gems are added with count 2 if the Wealth is "Wealthy", this is hardcoded.
 
