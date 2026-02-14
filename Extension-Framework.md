@@ -98,7 +98,7 @@ Alternatively you can specify the FormID in a decimal form, without the **0x** p
 ```
 "2049|Dawnguard.esm"
 ```
-<ins>**This is the only format supported on LE**</ins>, since the LE version of PapyrusUtil is outdated and doesn't support the hexadecimal format.
+<ins>**This is the only format supported on LE and VR**</ins>, since the LE and VR versions of PapyrusUtil are outdated and don't support the hexadecimal format.
 
 ## Structure
 
