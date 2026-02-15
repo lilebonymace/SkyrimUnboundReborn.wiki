@@ -23,7 +23,7 @@ Available SKSE Mod Events:
 
 **Usage example:**
 ```Papyrus
-Event OnInit() ; may also need to use OnPlayerLoadGame to keep the registration after full game reload
+Event OnInit()
     RegisterForModEvent("SkyrimUnbound_OnAdventureBegun", "OnAdventureBegun") ; the second parameter is your callback function name
 endEvent
 
