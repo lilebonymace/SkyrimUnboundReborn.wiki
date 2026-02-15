@@ -27,6 +27,10 @@ Event OnInit()
     RegisterForModEvent("SkyrimUnbound_OnAdventureBegun", "OnAdventureBegun") ; the second parameter is your callback function name
 endEvent
 
+Event OnPlayerLoadGame() ; only works on a ReferenceAlias filled with the Player NPC
+    RegisterForModEvent("SkyrimUnbound_OnAdventureBegun", "OnAdventureBegun")
+endEvent
+
 Event OnAdventureBegun() ; your callback function, can be named how you want
     ; ... your code ...
     UnregisterForModEvent("SkyrimUnbound_OnAdventureBegun") ; if you no longer need to track this event
