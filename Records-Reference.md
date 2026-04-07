@@ -33,7 +33,7 @@ This page lists various records in Skyrim Unbound.esp that you can edit to custo
 Misc:
 - **CharGenOutfit (0xDA75B4)** - The player's outfit in the starting room before the starting equipment is given (not used if the global setting "Clothes in Starting Room" is disabled).
 
-- **RefsToEnableForNonDragonborn (0x66019D)** - ObjectReferences to enable if the player is non-dragonborn and disable otherwise.
+- **RefsToEnableForNonDragonborn (0x66019D)** - ObjectReferences to enable if the player is non-dragonborn without shouts and disable otherwise.
 
 - **SkyrimUnboundBeggarClothes (0x95CBCF)** - Beggar armor parts, used in dialogue conditions to disable some NPC dialogues if the player looks like a beggar.
 
