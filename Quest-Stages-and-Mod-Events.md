@@ -32,3 +32,4 @@ Event OnAdventureBegun() ; your callback function, can be named how you want
     UnregisterForModEvent("SkyrimUnbound_OnAdventureBegun") ; if you no longer need to track this event
 endEvent
 ```
+Based on my tests, you don't need to re-register for SKSE Mod Events OnPlayerLoadGame.
