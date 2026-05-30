@@ -51,11 +51,11 @@ Conditions:
 - **armorIs : form[].** Allowed armor sets or FormLists with allowed armor sets (nested formlists are not supported). **armorIs** on a location type overrides **armorAddToRandom** on the hold. It's allowed to specify here armors that are not included into the randomization by default. For example, faction armor usually shouldn't be included into the randomization, but you can specify it in **armorIs** so that it will be auto selected with your faction location. Also read [Notes about armorIs/armorIsNot/armorAddToRandom](#notes-about-armorisarmorisnotarmoraddtorandom).
 - **armorIsNot : form[].** Armor sets or FormLists with armor sets that are not allowed (nested formlists are not supported). **armorIsNot** on the location type has priority over **armorAddToRandom** on the hold if they contain same armor sets. Also read [Notes about armorIs/armorIsNot/armorAddToRandom](#notes-about-armorisarmorisnotarmoraddtorandom).
 - **armorAddToRandom : form[].** Armor sets or FormLists with armor sets (nested formlists are not supported) that will be added to the armor randomization if this location type is selected. **armorAddToRandom** on the location type is combined with **armorAddToRandom** on the hold. Also read [Notes about armorIs/armorIsNot/armorAddToRandom](#notes-about-armorisarmorisnotarmoraddtorandom).
-- **headgearIs : string[].** Allowed values of the **Headgear** option. Valid values: **"Nothing"**, **"Default"**, **"Hood"**.
+- **headgearIs : string[].** Allowed values of the **Headgear** option. Valid values: **"Nothing"**, **"Default"**, **"Hood"**. Specifying "Hood" as the only allowed headgear prevents getting armors with **NoRandomHood** flag.
 - **hasWeapon : 0/1.** Whether the player must not/must have at least one weapon. Doesn't count items from the **Inventory** tab as weapons.
-- **hasSpells : 0/1.** Whether the player must not/must have at least one spell.
-- **hasWeaponOrSpells : 0/1.** Whether the player must not/must have at least one weapon or spell.
-- **wealthMin : 1-4.** The minimum required wealth level. 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**.
+- **hasSpells : 0/1.** Whether the player must not/must have at least one spell. 0 prevents getting armors with **MageOutfit** flag. 
+- **hasWeaponOrSpells : 0/1.** Whether the player must not/must have at least one weapon or spell. 0 prevents getting armors with **MageOutfit** flag. 
+- **wealthMin : 1-4.** The minimum required wealth level. 1 = **Beggar**, 2 = **Poor**, 3 = **Medium**, 4 = **Wealthy**. 2+ prevents getting rags as outfit.
 - **wealthMax : 1-4.** The maximum required wealth level. 
 - **hasBounty : 0/1.** Whether the player must not/must have a bounty on their head. Has priority over the **iAutoBounty** bounty chance.
 
