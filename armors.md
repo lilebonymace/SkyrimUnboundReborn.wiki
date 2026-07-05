@@ -34,7 +34,6 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
 - **"VampireOutfit"** - Sets this armor set as only suitable for vampires. Prevents getting this armor set randomly if the player is vampire.
 - **"NoRandomHood"** - Prevents getting a college hood with this armor set when headgear is randomized, or getting this armor set when headgear is set to **Hood**.
 - **"NoRandomShield"** - Prevents getting a shield with this armor set when weapons are randomized, or getting this armor set randomly when one-handed combination is set to **Shield**. Not needed for clothes, since shields are not randomly given with clothes.
-- **"NoRandomDagger"** - Prevents getting only a dagger with no other weapons with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to only have a dagger with no other weapons.
 - **"Scimitar"** - Prevents getting a 2H weapon or a 1H weapon other than scimitar or dagger with this armor set when weapons are randomized, or getting this armor set randomly if the player has selected to have a 2H weapon or a 1H weapon other than scimitar or dagger. 
 
 ## Template
@@ -48,7 +47,7 @@ Flags here are strings in the array. To add a flag, add it to the array. Flags:
         "sType" : "Clothes/Light/Heavy",
         "fAutoWeaponSet" : "0x0|Plugin Name.esp",
         "fAddToLists" : [ "0x0|Plugin Name.esp", "0x0|Plugin Name.esp" ],
-        "sFlags" : [ "AddToRandom", "EntryLevelArmor", "MageOutfit", "VampireOutfit", "NoRandomHood", "NoRandomShield", "NoRandomDagger", "Scimitar" ]
+        "sFlags" : [ "AddToRandom", "EntryLevelArmor", "MageOutfit", "VampireOutfit", "NoRandomHood", "NoRandomShield", "Scimitar" ]
     }
 ]
 ```
