@@ -35,7 +35,7 @@ For menu-type options only. One element of this array is one option inside the m
 - **fItemByWealth : form[] (optional)** - Same as **fItemByWealth** for Disabled-Enabled-Random-type options.
 
 ### sDefaultOption : string (optional)
-Sets the option selected by default in the MCM. Valid values: **"Enabled"** (not for menu-type options), **"Random"**. If not set, the default value is **"Disabled"**. Use **fDefaultOption** to choose a specific item for menu-type option
+Sets the option selected by default in the MCM. Valid values: **"Enabled"** (not for menu-type options), **"Random"**. If not set, the default value is **"Disabled"**. Use **fDefaultOption** to choose a specific item for menu-type options.
 
 ### fDefaultOption : form (optional)
 For menu-type options only. Sets the option selected by default in the MCM. Accepts the same form that you used in fItem inside "options"/in the formlist. If not set, the default value is **"Disabled"**. Use **sDefaultOption** to make **"Random"** the default option. 
